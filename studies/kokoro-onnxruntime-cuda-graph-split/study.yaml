@@ -1,0 +1,13 @@
+slug: kokoro-onnxruntime-cuda-graph-split
+title: "Kokoro-82M on ONNX Runtime CUDA: 124 ms to 19.9 ms per streamed chunk"
+article_url: https://www.benashby.com/kokoro-onnxruntime-cuda-graph-split/
+status: current # draft | current | corrected | superseded
+measured: 2026-12-18 to 2026-12-19
+hardware: [rtx-3090-i7-9700, rtx-pro-6000-blackwell]
+models:
+  - name: Kokoro-82M, ONNX export with timestamps
+    source: onnx-community/Kokoro-82M-v1.0-ONNX-timestamped
+    revision: dd4401a9add81ac692d20e240d22ec9dda82cc29
+    licence: Apache-2.0
+runtimes: [onnxruntime 1.24.4, onnxruntime 1.32.0]
+tags: [text-to-speech, kokoro, onnxruntime, cuda, cudnn]

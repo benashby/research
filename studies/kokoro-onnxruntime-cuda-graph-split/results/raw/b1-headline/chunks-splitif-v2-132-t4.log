@@ -1,0 +1,23 @@
+[0;93m2026-12-18 21:12:16.135271630 [W:onnxruntime:Default, onnxruntime_pybind_state.cc:824 operator()] No registered plugin EP device found for 'CUDAExecutionProvider' with device_id=0[m
+[0;93m2026-12-18 21:12:16.756454113 [W:onnxruntime:Default, onnxruntime_pybind_state.cc:824 operator()] No registered plugin EP device found for 'CUDAExecutionProvider' with device_id=0[m
+[0;93m2026-12-18 21:12:20.239879687 [W:onnxruntime:Default, scatter_nd.h:50 ScatterNDWithAtomicReduction] ScatterND with reduction=='none' only guarantees to be correct if indices are not duplicated.[m
+[0;93m2026-12-18 21:12:20.250676725 [W:onnxruntime:Default, scatter_nd.h:50 ScatterNDWithAtomicReduction] ScatterND with reduction=='none' only guarantees to be correct if indices are not duplicated.[m
+[0;93m2026-12-18 21:12:20.261733123 [W:onnxruntime:Default, scatter_nd.h:50 ScatterNDWithAtomicReduction] ScatterND with reduction=='none' only guarantees to be correct if indices are not duplicated.[m
+[0;93m2026-12-18 21:12:20.272226901 [W:onnxruntime:Default, scatter_nd.h:50 ScatterNDWithAtomicReduction] ScatterND with reduction=='none' only guarantees to be correct if indices are not duplicated.[m
+[0;93m2026-12-18 21:12:20.282456609 [W:onnxruntime:Default, scatter_nd.h:50 ScatterNDWithAtomicReduction] ScatterND with reduction=='none' only guarantees to be correct if indices are not duplicated.[m
+[0;93m2026-12-18 21:12:20.292544818 [W:onnxruntime:Default, scatter_nd.h:50 ScatterNDWithAtomicReduction] ScatterND with reduction=='none' only guarantees to be correct if indices are not duplicated.[m
+[0;93m2026-12-18 21:12:20.302567566 [W:onnxruntime:Default, scatter_nd.h:50 ScatterNDWithAtomicReduction] ScatterND with reduction=='none' only guarantees to be correct if indices are not duplicated.[m
+[0;93m2026-12-18 21:12:20.312637464 [W:onnxruntime:Default, scatter_nd.h:50 ScatterNDWithAtomicReduction] ScatterND with reduction=='none' only guarantees to be correct if indices are not duplicated.[m
+[0;93m2026-12-18 21:12:20.322810592 [W:onnxruntime:Default, scatter_nd.h:50 ScatterNDWithAtomicReduction] ScatterND with reduction=='none' only guarantees to be correct if indices are not duplicated.[m
+[0;93m2026-12-18 21:12:20.333737051 [W:onnxruntime:Default, scatter_nd.h:50 ScatterNDWithAtomicReduction] ScatterND with reduction=='none' only guarantees to be correct if indices are not duplicated.[m
+[0;93m2026-12-18 21:12:20.344085529 [W:onnxruntime:Default, scatter_nd.h:50 ScatterNDWithAtomicReduction] ScatterND with reduction=='none' only guarantees to be correct if indices are not duplicated.[m
+[0;93m2026-12-18 21:12:20.353969307 [W:onnxruntime:Default, scatter_nd.h:50 ScatterNDWithAtomicReduction] ScatterND with reduction=='none' only guarantees to be correct if indices are not duplicated.[m
+[0;93m2026-12-18 21:12:20.363908525 [W:onnxruntime:Default, scatter_nd.h:50 ScatterNDWithAtomicReduction] ScatterND with reduction=='none' only guarantees to be correct if indices are not duplicated.[m
+[0;93m2026-12-18 21:12:20.374358254 [W:onnxruntime:Default, scatter_nd.h:50 ScatterNDWithAtomicReduction] ScatterND with reduction=='none' only guarantees to be correct if indices are not duplicated.[m
+[0;93m2026-12-18 21:12:20.384870672 [W:onnxruntime:Default, scatter_nd.h:50 ScatterNDWithAtomicReduction] ScatterND with reduction=='none' only guarantees to be correct if indices are not duplicated.[m
+[0;93m2026-12-18 21:12:20.394998560 [W:onnxruntime:Default, scatter_nd.h:50 ScatterNDWithAtomicReduction] ScatterND with reduction=='none' only guarantees to be correct if indices are not duplicated.[m
+[0;93m2026-12-18 21:12:20.404970039 [W:onnxruntime:Default, scatter_nd.h:50 ScatterNDWithAtomicReduction] ScatterND with reduction=='none' only guarantees to be correct if indices are not duplicated.[m
+[0;93m2026-12-18 21:12:20.414952177 [W:onnxruntime:Default, scatter_nd.h:50 ScatterNDWithAtomicReduction] ScatterND with reduction=='none' only guarantees to be correct if indices are not duplicated.[m
+[0;93m2026-12-18 21:12:20.425027185 [W:onnxruntime:Default, scatter_nd.h:50 ScatterNDWithAtomicReduction] ScatterND with reduction=='none' only guarantees to be correct if indices are not duplicated.[m
+[0;93m2026-12-18 21:12:20.435180894 [W:onnxruntime:Default, scatter_nd.h:50 ScatterNDWithAtomicReduction] ScatterND with reduction=='none' only guarantees to be correct if indices are not duplicated.[m
+splitif create 4337.6 ms warm 1466.7 ms peak 4675 MiB foreign 0 | p1 p50 19.9 p95 26.1 max 29.1 | pair_first p50 18.9 p95 20.5 max 22.1 | pair_repeat p50 18.2 p95 19.1 max 20.0 | thrash p50 21.7 p95 25.9 max 26.3 | penalty p50 0.3 p95 1.7

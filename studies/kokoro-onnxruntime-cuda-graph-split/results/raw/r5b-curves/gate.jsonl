@@ -1,0 +1,5 @@
+{"t": 1797616411.173852, "label": "curve-flatgpu-graph-132", "waited_s": 10.0, "quiet": true, "cpu_busy": 0.0175, "gpu_util_max": 0}
+{"t": 1797617237.5483432, "label": "curve-flatgpu-eager-132", "waited_s": 796.5, "quiet": true, "cpu_busy": 0.0201, "gpu_util_max": 0}
+{"t": 1797617396.649619, "label": "curve-flatv2-eager-124", "waited_s": 130.1, "quiet": true, "cpu_busy": 0.0125, "gpu_util_max": 0}
+{"t": 1797617444.5222085, "label": "survey-chunks-all", "waited_s": 14.0, "quiet": true, "cpu_busy": 0.0106, "gpu_util_max": 0}
+{"t": 1797617529.1428974, "label": "survey-items-all", "waited_s": 12.0, "quiet": true, "cpu_busy": 0.0131, "gpu_util_max": 0}

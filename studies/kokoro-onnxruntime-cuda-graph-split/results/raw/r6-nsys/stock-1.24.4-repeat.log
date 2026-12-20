@@ -1,0 +1,24 @@
+WARNING: Device-side CUDA Event completion trace is currently enabled.
+         This may increase runtime overhead and the likelihood of false
+         dependencies across CUDA Streams. If you wish to avoid this, please
+         disable the feature with --cuda-event-trace=false.
+[0;93m2026-12-18 20:57:37.749069920 [W:onnxruntime:Default, scatter_nd.h:51 ScatterNDWithAtomicReduction] ScatterND with reduction=='none' only guarantees to be correct if indices are not duplicated.[m
+Capture range started in the application.
+Capture range ended in the application.
+Generating '<tmp>'
+
+[1/1] [0%                          ] stock-1.24.4-repeat.nsys-repProcessing events...
+
+[1/1] [0%                          ] stock-1.24.4-repeat.nsys-rep
+[1/1] [5%                          ] stock-1.24.4-repeat.nsys-rep
+[1/1] [==18%                       ] stock-1.24.4-repeat.nsys-rep
+[1/1] [=====30%                    ] stock-1.24.4-repeat.nsys-rep
+[1/1] [=========44%                ] stock-1.24.4-repeat.nsys-rep
+[1/1] [============57%             ] stock-1.24.4-repeat.nsys-rep
+[1/1] [================71%         ] stock-1.24.4-repeat.nsys-rep
+[1/1] [==================77%       ] stock-1.24.4-repeat.nsys-rep
+[1/1] [========================100%] stock-1.24.4-repeat.nsys-rep
+[1/1] [========================100%] stock-1.24.4-repeat.nsys-rep
+repeat per-call ms: [188.5, 187.0, 171.1, 172.4, 170.2, 174.7, 174.1, 184.2, 197.6, 195.9]
+Generated:
+	runs/r6-nsys/stock-1.24.4-repeat.nsys-rep

@@ -1,0 +1,15 @@
+{"t": 1797681819.8526776, "label": "chunks-stock-exh-124-t1", "waited_s": 6.0, "quiet": true, "cpu_busy": 0.0144, "gpu_util_max": 0}
+{"t": 1797681896.0519633, "label": "chunks-stock-exh-124cudnn929-t1", "waited_s": 6.0, "quiet": true, "cpu_busy": 0.0112, "gpu_util_max": 0}
+{"t": 1797681985.9000428, "label": "chunks-stock-def-124cudnn929-t1", "waited_s": 6.0, "quiet": true, "cpu_busy": 0.0144, "gpu_util_max": 0}
+{"t": 1797682042.8112476, "label": "chunks-stock-exh-124-t2", "waited_s": 6.0, "quiet": true, "cpu_busy": 0.0131, "gpu_util_max": 0}
+{"t": 1797682119.1058939, "label": "chunks-stock-exh-124cudnn929-t2", "waited_s": 6.0, "quiet": true, "cpu_busy": 0.0081, "gpu_util_max": 0}
+{"t": 1797682209.8354948, "label": "chunks-stock-def-124cudnn929-t2", "waited_s": 6.0, "quiet": true, "cpu_busy": 0.0144, "gpu_util_max": 0}
+{"t": 1797682267.0314775, "label": "chunks-stock-exh-124-t3", "waited_s": 6.0, "quiet": true, "cpu_busy": 0.0281, "gpu_util_max": 0}
+{"t": 1797682343.954593, "label": "chunks-stock-exh-124cudnn929-t3", "waited_s": 6.0, "quiet": true, "cpu_busy": 0.01, "gpu_util_max": 0}
+{"t": 1797682434.6226747, "label": "chunks-stock-def-124cudnn929-t3", "waited_s": 6.0, "quiet": true, "cpu_busy": 0.0119, "gpu_util_max": 0}
+{"t": 1797682491.8923776, "label": "chunks-stock-exh-124-t4", "waited_s": 6.0, "quiet": true, "cpu_busy": 0.0119, "gpu_util_max": 0}
+{"t": 1797682568.3813367, "label": "chunks-stock-exh-124cudnn929-t4", "waited_s": 6.0, "quiet": true, "cpu_busy": 0.01, "gpu_util_max": 0}
+{"t": 1797682659.028232, "label": "chunks-stock-def-124cudnn929-t4", "waited_s": 6.0, "quiet": true, "cpu_busy": 0.0131, "gpu_util_max": 0}
+{"t": 1797682716.3556476, "label": "chunks-stock-exh-124-t5", "waited_s": 6.0, "quiet": true, "cpu_busy": 0.0125, "gpu_util_max": 0}
+{"t": 1797682792.4232202, "label": "chunks-stock-exh-124cudnn929-t5", "waited_s": 6.0, "quiet": true, "cpu_busy": 0.0119, "gpu_util_max": 0}
+{"t": 1797682883.5979924, "label": "chunks-stock-def-124cudnn929-t5", "waited_s": 6.0, "quiet": true, "cpu_busy": 0.0144, "gpu_util_max": 0}

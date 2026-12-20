@@ -1,0 +1,7 @@
+{
+  "id": "rtx-pro-6000-blackwell",
+  "kind": "cloud virtual machine, GPU not shared during the runs",
+  "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition, 96 GB",
+  "gpu_driver": "595.71.05",
+  "cpu": "AMD EPYC 9B45"
+}

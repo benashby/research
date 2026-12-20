@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite the study you used. Each study folder lists its own citation."
+title: "research: results and test data behind benashby.com"
+type: software
+authors:
+  - family-names: Ashby
+    given-names: Ben
+repository-code: "https://github.com/benashby/research"
+url: "https://benashby.com"
+license: MIT

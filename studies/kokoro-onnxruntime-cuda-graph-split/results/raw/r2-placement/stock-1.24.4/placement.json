@@ -1,0 +1,262 @@
+{
+ "ort": "1.24.4",
+ "ep_options": {
+  "device_id": 0,
+  "cudnn_conv_algo_search": "EXHAUSTIVE"
+ },
+ "optimized_nodes": 2331,
+ "op_counts": {
+  "Add": 393,
+  "Mul": 267,
+  "Unsqueeze": 192,
+  "Gather": 134,
+  "ReduceMean": 130,
+  "MatMul": 101,
+  "Div": 94,
+  "Sqrt": 90,
+  "Conv": 88,
+  "Transpose": 87,
+  "Split": 74,
+  "Gemm": 73,
+  "Shape": 73,
+  "Concat": 72,
+  "Sub": 68,
+  "Reshape": 61,
+  "Sin": 51,
+  "Pow": 50,
+  "MemcpyFromHost": 28,
+  "LeakyRelu": 28,
+  "Slice": 22,
+  "LayerNormalization": 19,
+  "Cast": 18,
+  "Softmax": 12,
+  "FastGelu": 12,
+  "SkipLayerNormalization": 12,
+  "MemcpyToHost": 11,
+  "Where": 7,
+  "ConstantOfShape": 6,
+  "LSTM": 6,
+  "ConvTranspose": 6,
+  "Resize": 6,
+  "Expand": 5,
+  "Squeeze": 5,
+  "Equal": 4,
+  "Greater": 3,
+  "CumSum": 2,
+  "Range": 2,
+  "Less": 2,
+  "Pad": 2,
+  "Sigmoid": 1,
+  "ReduceSum": 1,
+  "Round": 1,
+  "Clip": 1,
+  "GreaterOrEqual": 1,
+  "And": 1,
+  "FusedMatMul": 1,
+  "Floor": 1,
+  "Tanh": 1,
+  "STFT": 1,
+  "Atan": 1,
+  "Exp": 1,
+  "Cos": 1,
+  "NonZero": 1,
+  "ScatterND": 1
+ },
+ "memcpy": {
+  "count": 39,
+  "from_host": 28,
+  "to_host": 11,
+  "consumers": {
+   "MemcpyFromHost->Mul": 25,
+   "MemcpyFromHost->LSTM": 10,
+   "MemcpyToHost->Resize": 6,
+   "MemcpyFromHost->Transpose": 4,
+   "MemcpyFromHost->Conv": 3,
+   "MemcpyToHost->Pad": 2,
+   "MemcpyFromHost->Add": 2,
+   "MemcpyFromHost->Expand": 1,
+   "MemcpyToHost->Range": 1,
+   "MemcpyFromHost->Shape": 1,
+   "MemcpyFromHost->Reshape": 1,
+   "MemcpyToHost->STFT": 1,
+   "MemcpyToHost->Atan": 1,
+   "MemcpyFromHost->Sub": 1,
+   "MemcpyFromHost->Where": 1
+  }
+ },
+ "profile_file": "profile_2026-12-18_06-51-34.json",
+ "kernel_time_ms_per_run_by_provider": {
+  "CUDAExecutionProvider": 241.25,
+  "CPUExecutionProvider": 146.93
+ },
+ "kernel_time_ms_per_run_top_ops": [
+  {
+   "provider": "CUDAExecutionProvider",
+   "op": "Conv",
+   "ms_per_run": 151.85,
+   "events_per_run": 88.0
+  },
+  {
+   "provider": "CPUExecutionProvider",
+   "op": "STFT",
+   "ms_per_run": 125.31,
+   "events_per_run": 1.0
+  },
+  {
+   "provider": "CUDAExecutionProvider",
+   "op": "LSTM",
+   "ms_per_run": 15.65,
+   "events_per_run": 6.0
+  },
+  {
+   "provider": "CPUExecutionProvider",
+   "op": "Resize",
+   "ms_per_run": 12.46,
+   "events_per_run": 6.0
+  },
+  {
+   "provider": "CUDAExecutionProvider",
+   "op": "Mul",
+   "ms_per_run": 11.97,
+   "events_per_run": 267.0
+  },
+  {
+   "provider": "CUDAExecutionProvider",
+   "op": "Gemm",
+   "ms_per_run": 9.75,
+   "events_per_run": 73.0
+  },
+  {
+   "provider": "CUDAExecutionProvider",
+   "op": "MemcpyToHost",
+   "ms_per_run": 8.95,
+   "events_per_run": 11.0
+  },
+  {
+   "provider": "CUDAExecutionProvider",
+   "op": "ConvTranspose",
+   "ms_per_run": 8.09,
+   "events_per_run": 6.0
+  },
+  {
+   "provider": "CPUExecutionProvider",
+   "op": "Pad",
+   "ms_per_run": 6.73,
+   "events_per_run": 2.0
+  },
+  {
+   "provider": "CUDAExecutionProvider",
+   "op": "Add",
+   "ms_per_run": 6.33,
+   "events_per_run": 393.0
+  },
+  {
+   "provider": "CUDAExecutionProvider",
+   "op": "MatMul",
+   "ms_per_run": 4.64,
+   "events_per_run": 101.0
+  },
+  {
+   "provider": "CUDAExecutionProvider",
+   "op": "MemcpyFromHost",
+   "ms_per_run": 4.39,
+   "events_per_run": 28.0
+  },
+  {
+   "provider": "CUDAExecutionProvider",
+   "op": "ReduceMean",
+   "ms_per_run": 2.53,
+   "events_per_run": 130.0
+  },
+  {
+   "provider": "CUDAExecutionProvider",
+   "op": "Sin",
+   "ms_per_run": 1.72,
+   "events_per_run": 51.0
+  },
+  {
+   "provider": "CUDAExecutionProvider",
+   "op": "Split",
+   "ms_per_run": 1.67,
+   "events_per_run": 74.0
+  },
+  {
+   "provider": "CUDAExecutionProvider",
+   "op": "Sub",
+   "ms_per_run": 1.38,
+   "events_per_run": 68.0
+  },
+  {
+   "provider": "CUDAExecutionProvider",
+   "op": "Transpose",
+   "ms_per_run": 1.31,
+   "events_per_run": 87.0
+  },
+  {
+   "provider": "CUDAExecutionProvider",
+   "op": "Div",
+   "ms_per_run": 1.27,
+   "events_per_run": 82.0
+  },
+  {
+   "provider": "CUDAExecutionProvider",
+   "op": "NonZero",
+   "ms_per_run": 1.18,
+   "events_per_run": 1.0
+  },
+  {
+   "provider": "CUDAExecutionProvider",
+   "op": "Sqrt",
+   "ms_per_run": 1.11,
+   "events_per_run": 66.0
+  },
+  {
+   "provider": "CUDAExecutionProvider",
+   "op": "Reshape",
+   "ms_per_run": 0.84,
+   "events_per_run": 61.0
+  },
+  {
+   "provider": "CUDAExecutionProvider",
+   "op": "Pow",
+   "ms_per_run": 0.77,
+   "events_per_run": 50.0
+  },
+  {
+   "provider": "CUDAExecutionProvider",
+   "op": "Where",
+   "ms_per_run": 0.71,
+   "events_per_run": 3.0
+  },
+  {
+   "provider": "CUDAExecutionProvider",
+   "op": "Cast",
+   "ms_per_run": 0.7,
+   "events_per_run": 6.0
+  },
+  {
+   "provider": "CPUExecutionProvider",
+   "op": "Gather",
+   "ms_per_run": 0.6,
+   "events_per_run": 123.0
+  }
+ ],
+ "cpu_ops": [
+  "Atan",
+  "Cast",
+  "Concat",
+  "ConstantOfShape",
+  "Div",
+  "Equal",
+  "Gather",
+  "Pad",
+  "Resize",
+  "STFT",
+  "Shape",
+  "Slice",
+  "Sqrt",
+  "Squeeze",
+  "Unsqueeze",
+  "Where"
+ ]
+}

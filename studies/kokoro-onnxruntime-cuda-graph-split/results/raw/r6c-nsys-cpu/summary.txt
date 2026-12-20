@@ -1,0 +1,76 @@
+== stock-1.24.4-new: 1255 samples
+   leaf by module: onnxruntime_pybind11_state.cpython-312-x86_64-linux-gnu.so 432, libcudnn_engines_precompiled.so.9 251, libc.so.6 155, libcudnn_graph.so.9 111, libcuda.so.595.71.05 97, libstdc++.so.6.0.34 74, libcupti.so.12.9 47, libToolsInjection64.so 28
+   inclusive by module: onnxruntime_pybind11_state.cpython-312-x86_64-linux-gnu.so 630, [Max depth] 313, libcudnn_engines_precompiled.so.9 313, libcudnn_graph.so.9 228, libonnxruntime_providers_cuda.so 215, libc.so.6 155, libcuda.so.595.71.05 114, libstdc++.so.6.0.34 83
+          28  libstdc++.so.6.0.34          __cxxabiv1::__vmi_class_type_info::__do_dyncast(long, __cxxabiv1::__cl
+          27  libc.so.6                    __memcpy_avx_unaligned_erms
+          22  libc.so.6                    __strcmp_avx2
+          15  libc.so.6                    __memset_avx2_unaligned_erms
+          14  libstdc++.so.6.0.34          __cxxabiv1::__si_class_type_info::__do_dyncast(long, __cxxabiv1::__cla
+          14  libc.so.6                    __GI___pthread_mutex_unlock_usercnt
+          11  libstdc++.so.6.0.34          __dynamic_cast
+          10  libstdc++.so.6.0.34          __cxxabiv1::__class_type_info::__do_dyncast(long, __cxxabiv1::__class_
+           9  libc.so.6                    __pthread_mutex_trylock@GLIBC_2
+           9  ld-linux-x86-64.so.2         __tls_get_addr
+           8  libc.so.6                    _int_malloc
+           8  libcudnn_graph.so.9          traceback_iretf_impl(char const*, cudnnStatus_t, bool)
+           8  onnxruntime_pybind11_state.c 0x7fffd13a24a3
+           7  onnxruntime_pybind11_state.c 0x7fffd13a1ee0
+           7  onnxruntime_pybind11_state.c 0x7fffd13a2435
+== stock-1.32.0-new: 1359 samples
+   leaf by module: onnxruntime_pybind11_state.cpython-312-x86_64-linux-gnu.so 382, libcudnn_engines_precompiled.so.9 297, libc.so.6 199, libcudnn_graph.so.9 159, libstdc++.so.6.0.34 87, libcuda.so.595.71.05 86, libcupti.so.12.9 51, libToolsInjection64.so 36
+   inclusive by module: onnxruntime_pybind11_state.cpython-312-x86_64-linux-gnu.so 612, libcudnn_engines_precompiled.so.9 369, [Max depth] 340, libcudnn_graph.so.9 294, libonnxruntime_providers_cuda.so 248, libc.so.6 200, libstdc++.so.6.0.34 108, libcuda.so.595.71.05 106
+          48  libc.so.6                    __strcmp_avx2
+          34  libstdc++.so.6.0.34          __cxxabiv1::__vmi_class_type_info::__do_dyncast(long, __cxxabiv1::__cl
+          24  libc.so.6                    __memcpy_avx_unaligned_erms
+          20  libc.so.6                    _int_malloc
+          15  libstdc++.so.6.0.34          __dynamic_cast
+          15  libcudnn_graph.so.9          traceback_iretf_impl(char const*, cudnnStatus_t, bool, char const*, ..
+          13  libstdc++.so.6.0.34          __cxxabiv1::__si_class_type_info::__do_dyncast(long, __cxxabiv1::__cla
+          12  libcudnn_graph.so.9          cudnn::cnn::PerfKnobs::PerfKnobs(int, cudnn::cnn::PerfKnobInfo const*)
+          11  libcudnn_graph.so.9          cudnn::cnn::PerfKnobs::initKnobs(int, cudnn::cnn::PerfKnobInfo const*)
+          10  libc.so.6                    __pthread_getspecific@GLIBC_2
+          10  libcudnn_engines_precompiled 0x7ffe6d2e4622
+          10  libc.so.6                    __memset_avx2_unaligned_erms
+          10  libc.so.6                    __libc_free
+           8  libcudnn_graph.so.9          cudnn::backend::EngineConfig::finalize_internal()
+           8  libcudnn_graph.so.9          traceback_iretf_impl(char const*, cudnnStatus_t, bool)
+== stock-1.24.4-repeat: 1135 samples
+   leaf by module: onnxruntime_pybind11_state.cpython-312-x86_64-linux-gnu.so 360, libcudnn_engines_precompiled.so.9 194, libc.so.6 159, libcudnn_graph.so.9 116, libcuda.so.595.71.05 100, libstdc++.so.6.0.34 73, libcupti.so.12.9 57, libonnxruntime_providers_cuda.so 22
+   inclusive by module: onnxruntime_pybind11_state.cpython-312-x86_64-linux-gnu.so 533, [Max depth] 283, libcudnn_engines_precompiled.so.9 252, libcudnn_graph.so.9 226, libonnxruntime_providers_cuda.so 203, libc.so.6 159, libcuda.so.595.71.05 121, libstdc++.so.6.0.34 82
+          40  libstdc++.so.6.0.34          __cxxabiv1::__vmi_class_type_info::__do_dyncast(long, __cxxabiv1::__cl
+          28  libc.so.6                    __strcmp_avx2
+          25  libc.so.6                    __memcpy_avx_unaligned_erms
+          13  libc.so.6                    __GI___pthread_mutex_unlock_usercnt
+          12  libstdc++.so.6.0.34          __cxxabiv1::__si_class_type_info::__do_dyncast(long, __cxxabiv1::__cla
+          12  libc.so.6                    _int_malloc
+          11  onnxruntime_pybind11_state.c 0x7fffd13a24b6
+          11  libstdc++.so.6.0.34          __dynamic_cast
+          10  libcudnn_graph.so.9          traceback_iretf_impl(char const*, cudnnStatus_t, bool)
+          10  libc.so.6                    __memset_avx2_unaligned_erms
+           9  libc.so.6                    __pthread_getspecific@GLIBC_2
+           9  libc.so.6                    __libc_malloc
+           8  libcuda.so.595.71.05         0x7fff74620974
+           8  libcudnn_engines_precompiled 0x7ffe468da862
+           7  libc.so.6                    __pthread_mutex_trylock@GLIBC_2
+== stock-1.32.0-repeat: 1131 samples
+   leaf by module: onnxruntime_pybind11_state.cpython-312-x86_64-linux-gnu.so 326, libcudnn_engines_precompiled.so.9 237, libc.so.6 149, libcudnn_graph.so.9 104, libcuda.so.595.71.05 86, libstdc++.so.6.0.34 86, libcupti.so.12.9 53, libToolsInjection64.so 32
+   inclusive by module: onnxruntime_pybind11_state.cpython-312-x86_64-linux-gnu.so 511, libcudnn_engines_precompiled.so.9 298, [Max depth] 282, libcudnn_graph.so.9 216, libonnxruntime_providers_cuda.so 201, libc.so.6 150, libcuda.so.595.71.05 107, libstdc++.so.6.0.34 100
+          31  libstdc++.so.6.0.34          __cxxabiv1::__vmi_class_type_info::__do_dyncast(long, __cxxabiv1::__cl
+          29  libc.so.6                    __strcmp_avx2
+          21  libstdc++.so.6.0.34          __dynamic_cast
+          16  libc.so.6                    __memset_avx2_unaligned_erms
+          16  libstdc++.so.6.0.34          __cxxabiv1::__si_class_type_info::__do_dyncast(long, __cxxabiv1::__cla
+          13  libc.so.6                    __GI___pthread_mutex_unlock_usercnt
+          11  libc.so.6                    __memcpy_avx_unaligned_erms
+          10  [kernel.kallsyms]            0xffffffff91201280
+          10  libcudnn_engines_precompiled 0x7ffe692e4622
+           9  libc.so.6                    _int_malloc
+           9  libcudnn_graph.so.9          traceback_iretf_impl(char const*, cudnnStatus_t, bool, char const*, ..
+           9  libc.so.6                    __libc_malloc
+           8  libc.so.6                    __libc_free
+           8  libcudnn_graph.so.9          traceback_iretf_impl(char const*, cudnnStatus_t)
+           8  libc.so.6                    __pthread_mutex_trylock@GLIBC_2
+new per-call ms: [163.7, 165.3, 170.0, 179.4, 186.1, 198.2, 204.4, 215.1, 221.1, 241.1]
+repeat per-call ms: [188.5, 186.6, 172.2, 176.2, 171.9, 175.0, 173.9, 174.2, 178.3, 178.0]
+new per-call ms: [196.5, 198.4, 201.9, 210.7, 220.5, 215.7, 221.6, 230.4, 234.4, 241.3]
+repeat per-call ms: [221.0, 216.4, 205.4, 208.3, 205.4, 89.6, 194.6, 86.0, 195.2, 194.8]

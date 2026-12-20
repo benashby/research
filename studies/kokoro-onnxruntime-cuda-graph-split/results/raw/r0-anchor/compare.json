@@ -1,0 +1,1 @@
+{"sentences": 200, "durations_equal": 200, "durations_maxdiff": 0.0, "samples_equal": 200, "env_db_max": 2.421, "env_db_max_p50_over_sentences": 1.095, "env_db_p99_pooled": 1.059, "env_db_p50_pooled": 0.3819, "voiced_frames": 24344, "snr_db_p50": 16.3, "snr_db_min": 11.8, "snr_db_max": 18.7}

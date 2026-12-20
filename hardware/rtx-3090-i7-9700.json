@@ -1,0 +1,7 @@
+{
+  "id": "rtx-3090-i7-9700",
+  "kind": "Linux workstation, shared with other work during the runs",
+  "gpu": "NVIDIA GeForce RTX 3090, 24 GB",
+  "gpu_driver": "595.71.05",
+  "cpu": "Intel Core i7-9700"
+}
