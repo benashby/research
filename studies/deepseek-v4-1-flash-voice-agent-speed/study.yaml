@@ -1,0 +1,21 @@
+slug: deepseek-v4-1-flash-voice-agent-speed
+title: "How fast must a voice agent's model be? DeepSeek-V4.1-Flash on two H100s"
+article_url: https://www.benashby.com/deepseek-v4-1-flash-voice-agent-speed/
+status: current # draft | current | corrected | superseded
+measured: 2026-12-17 to 2026-12-19
+hardware: [two-h100-xeon-8481c]
+models:
+  - name: DeepSeek-V4.1-Flash-1214
+    source: deepseek-ai/DeepSeek-V4.1-Flash-1214
+    revision: 1589ebaa
+    licence: MIT
+  - name: UD-Q4_K_XL and UD-IQ1_M builds
+    source: unsloth/DeepSeek-V4.1-Flash-1214-GGUF
+    revision: d84dcdef
+    licence: MIT
+  - name: GSQ-RCO IQ2_XXS and IQ1_M builds, and the DSpark draft model
+    source: AtomicChat/DeepSeek-V4.1-Flash-1214-GSQ-RCO-GGUF
+    revision: b2a70d8f
+    licence: MIT
+runtimes: [llama.cpp b13409, vLLM 0.35.0]
+tags: [voice-agents, latency, deepseek, llama-cpp, vllm]

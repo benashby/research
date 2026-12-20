@@ -1,0 +1,8 @@
+{
+  "id": "two-h100-xeon-8481c",
+  "kind": "cloud virtual machine, not shared during the runs",
+  "gpu": "2x NVIDIA H100 80 GB",
+  "gpu_driver": "595.71.05",
+  "cpu": "Intel Xeon Platinum 8481C, 52 virtual CPUs",
+  "memory": "460 GiB"
+}
