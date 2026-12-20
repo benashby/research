@@ -19,6 +19,10 @@ are removed.
 | `r8-trim/` | trimming the model's silence padding before decoding: frames cut per chunk (`frames.json`) and the fidelity of the trimmed audio (`q/summary.json`, `q/per_utt.jsonl`) |
 | `r13-rtsim/` | the real-time test on the RTX 3090 |
 | `b1-headline/` | the headline matrix on an RTX PRO 6000 Blackwell |
+| `b1r-headline/` | that matrix again, with the host's load recorded in every trial |
+| `r15-audio/` | the sound comparison with PyTorch: the marks set beforehand, the scores of every clip, and `verdict.json` |
+| `r16-enc-tf32/` | the same clips with TF32 off in the encoder, and five paired timing trials (`T` before, `T2` after) |
+| `r16-listen/` | the ten blind pairs and the answers |
 | `r0-anchor/`, `r1-search/`, `r3-matrix/` | runs on the first version's private corpus, as aggregates only |
 
 Runs on the private 200-sentence corpus (`r0`, `r1` and `r3`) keep only

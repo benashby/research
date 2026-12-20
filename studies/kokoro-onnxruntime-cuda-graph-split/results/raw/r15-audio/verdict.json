@@ -1,0 +1,117 @@
+{
+ "registered": {
+  "1 length": {
+   "parts": {
+    "chunks": {
+     "items": 400,
+     "differ": 8,
+     "share_pct": 2.0,
+     "max_frames": 1.0
+    },
+    "items": {
+     "items": 253,
+     "differ": 16,
+     "share_pct": 6.32,
+     "max_frames": 1.0
+    }
+   },
+   "differ": 24,
+   "of": 653,
+   "share_pct": 3.68,
+   "max_frames": 1.0,
+   "pass": false
+  },
+  "2 loudness": {
+   "n": 629,
+   "median_db": -0.041,
+   "p2.5": -0.113,
+   "p97.5": -0.009,
+   "within_half_db_pct": 99.8,
+   "pass": true
+  },
+  "3 timbre": {
+   "mcd_T": 1.067,
+   "mcd_C_floor": 1.155,
+   "pass": true
+  },
+  "4 pitch": {
+   "n": 629,
+   "median_cents": 3.73,
+   "pass": true
+  },
+  "5 words": {
+   "n": 251,
+   "mean_diff": 5e-05,
+   "ci95": [
+    -0.00033,
+    0.00054
+   ],
+   "mean_P": 0.009,
+   "pass": true
+  },
+  "6 naturalness": {
+   "n": 253,
+   "mean_diff": -0.00447,
+   "ci95": [
+    -0.00706,
+    -0.00228
+   ],
+   "mean_P": 4.468,
+   "pass": true
+  }
+ },
+ "voices": {
+  "af_heart@0.8": {
+   "n": 76,
+   "differ": 3,
+   "max_frames": 1.0,
+   "lufs_median": -0.031,
+   "mcd": 1.006,
+   "f0_cents": 2.94
+  },
+  "af_heart@1.25": {
+   "n": 76,
+   "differ": 1,
+   "max_frames": 1.0,
+   "lufs_median": -0.038,
+   "mcd": 0.934,
+   "f0_cents": 3.36
+  },
+  "am_adam@1.0": {
+   "n": 76,
+   "differ": 3,
+   "max_frames": 1.0,
+   "lufs_median": -0.012,
+   "mcd": 0.9,
+   "f0_cents": 3.11
+  },
+  "am_michael@1.0": {
+   "n": 76,
+   "differ": 0,
+   "max_frames": 0.0,
+   "lufs_median": -0.008,
+   "mcd": 0.834,
+   "f0_cents": 3.2
+  },
+  "bf_emma@1.0": {
+   "n": 76,
+   "differ": 1,
+   "max_frames": 1.0,
+   "lufs_median": -0.013,
+   "mcd": 0.723,
+   "f0_cents": 1.93
+  }
+ },
+ "exploratory_tf32_lengths": {
+  "items": {
+   "tf32_off_differ": 0,
+   "tf32_on_differ": 16,
+   "of": 253
+  },
+  "chunks": {
+   "tf32_off_differ": 0,
+   "tf32_on_differ": 8,
+   "of": 400
+  }
+ }
+}
