@@ -1,0 +1,4 @@
+[0;93m2026-12-18 17:00:45.932604931 [W:onnxruntime:Default, onnxruntime_pybind_state.cc:824 operator()] No registered plugin EP device found for 'CUDAExecutionProvider' with device_id=0[m
+[0;93m2026-12-18 17:00:46.440860392 [W:onnxruntime:Default, onnxruntime_pybind_state.cc:824 operator()] No registered plugin EP device found for 'CUDAExecutionProvider' with device_id=0[m
+[0;93m2026-12-18 17:00:46.815175452 [W:onnxruntime:Default, onnxruntime_pybind_state.cc:824 operator()] No registered plugin EP device found for 'CUDAExecutionProvider' with device_id=0[m
+chunked sessions=16 workers=1 turns=128 ttfa p50 78.7 p95 106.8 p99 123.0 max 131.6 ms; turns with underrun 0; peak 2058 MiB

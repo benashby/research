@@ -1,0 +1,2 @@
+[0;93m2026-12-19 05:12:25.130993725 [W:onnxruntime:Default, scatter_nd.h:51 ScatterNDWithAtomicReduction] ScatterND with reduction=='none' only guarantees to be correct if indices are not duplicated.[m
+stock create 923.7 ms warm 862.3 ms peak 1764 MiB foreign 0 | p1 p50 149.0 p95 193.6 max 204.8 | pair_first p50 148.4 p95 155.6 max 167.0 | pair_repeat p50 41.1 p95 46.3 max 54.8 | thrash p50 166.4 p95 199.7 max 201.3 | penalty p50 106.6 p95 110.5

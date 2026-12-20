@@ -1,0 +1,2 @@
+[0;93m2026-12-18 11:10:00.012587930 [W:onnxruntime:Default, scatter_nd.h:51 ScatterNDWithAtomicReduction] ScatterND with reduction=='none' only guarantees to be correct if indices are not duplicated.[m
+decoder: 0.1539 ms/frame + 5.89 ms; B=32 10.7 ms, B=1776 279.8 ms; encoder 8 ids 4.6 ms, 510 ids 49.4 ms; foreign 0

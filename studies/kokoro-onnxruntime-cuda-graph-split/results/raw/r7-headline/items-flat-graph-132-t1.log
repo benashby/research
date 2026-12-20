@@ -1,0 +1,4 @@
+[0;93m2026-12-18 09:21:34.261622273 [W:onnxruntime:Default, onnxruntime_pybind_state.cc:824 operator()] No registered plugin EP device found for 'CUDAExecutionProvider' with device_id=0[m
+[0;93m2026-12-18 09:21:34.616015123 [W:onnxruntime:Default, onnxruntime_pybind_state.cc:824 operator()] No registered plugin EP device found for 'CUDAExecutionProvider' with device_id=0[m
+[0;93m2026-12-18 09:21:34.963115896 [W:onnxruntime:Default, onnxruntime_pybind_state.cc:824 operator()] No registered plugin EP device found for 'CUDAExecutionProvider' with device_id=0[m
+splitflat create 1027.3 ms warm 7161.0 ms peak 4762 MiB foreign 9 | p1 p50 57.0 p95 193.8 max 199.9 | pair_first p50 23.1 p95 35.6 max 37.2 | pair_repeat p50 18.7 p95 31.5 max 32.0 | thrash p50 89.8 p95 192.1 max 193.8 | penalty p50 3.9 p95 5.0

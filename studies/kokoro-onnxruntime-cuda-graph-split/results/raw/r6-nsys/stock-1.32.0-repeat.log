@@ -1,0 +1,28 @@
+WARNING: Device-side CUDA Event completion trace is currently enabled.
+         This may increase runtime overhead and the likelihood of false
+         dependencies across CUDA Streams. If you wish to avoid this, please
+         disable the feature with --cuda-event-trace=false.
+[0;93m2026-12-18 20:57:51.719299716 [W:onnxruntime:Default, onnxruntime_pybind_state.cc:824 operator()] No registered plugin EP device found for 'CUDAExecutionProvider' with device_id=0[m
+[0;93m2026-12-18 20:57:52.418118761 [W:onnxruntime:Default, scatter_nd.h:50 ScatterNDWithAtomicReduction] ScatterND with reduction=='none' only guarantees to be correct if indices are not duplicated.[m
+Capture range started in the application.
+Capture range ended in the application.
+Generating '<tmp>'
+
+[1/1] [0%                          ] stock-1.32.0-repeat.nsys-repProcessing events...
+
+[1/1] [0%                          ] stock-1.32.0-repeat.nsys-rep
+[1/1] [11%                         ] stock-1.32.0-repeat.nsys-rep
+[1/1] [==19%                       ] stock-1.32.0-repeat.nsys-rep
+[1/1] [====28%                     ] stock-1.32.0-repeat.nsys-rep
+[1/1] [=======37%                  ] stock-1.32.0-repeat.nsys-rep
+[1/1] [=========46%                ] stock-1.32.0-repeat.nsys-rep
+[1/1] [============55%             ] stock-1.32.0-repeat.nsys-rep
+[1/1] [==============64%           ] stock-1.32.0-repeat.nsys-rep
+[1/1] [=================73%        ] stock-1.32.0-repeat.nsys-rep
+[1/1] [===================82%      ] stock-1.32.0-repeat.nsys-rep
+[1/1] [=====================87%    ] stock-1.32.0-repeat.nsys-rep
+[1/1] [========================100%] stock-1.32.0-repeat.nsys-rep
+[1/1] [========================100%] stock-1.32.0-repeat.nsys-rep
+repeat per-call ms: [223.7, 218.1, 206.1, 209.0, 207.5, 90.0, 196.1, 86.8, 198.9, 198.1]
+Generated:
+	runs/r6-nsys/stock-1.32.0-repeat.nsys-rep

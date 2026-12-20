@@ -1,0 +1,2 @@
+[0;93m2026-12-18 14:49:20.529210197 [W:onnxruntime:Default, scatter_nd.h:51 ScatterNDWithAtomicReduction] ScatterND with reduction=='none' only guarantees to be correct if indices are not duplicated.[m
+chunked sessions=1 workers=1 turns=30 ttfa p50 291.5 p95 341.3 p99 473.7 max 525.0 ms; turns with underrun 0; peak 1774 MiB

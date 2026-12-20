@@ -1,0 +1,3 @@
+[0;93m2026-12-18 10:38:49.241808656 [W:onnxruntime:Default, onnxruntime_pybind_state.cc:824 operator()] No registered plugin EP device found for 'CUDAExecutionProvider' with device_id=0[m
+[0;93m2026-12-18 10:38:49.800341720 [W:onnxruntime:Default, scatter_nd.h:50 ScatterNDWithAtomicReduction] ScatterND with reduction=='none' only guarantees to be correct if indices are not duplicated.[m
+stock create 782.4 ms warm 941.7 ms peak 3892 MiB foreign 207 | p1 p50 224.7 p95 537.9 max 608.0 | pair_first p50 149.9 p95 177.4 max 198.2 | pair_repeat p50 44.2 p95 72.4 max 73.3 | thrash p50 311.6 p95 592.6 max 604.5 | penalty p50 107.7 p95 113.8

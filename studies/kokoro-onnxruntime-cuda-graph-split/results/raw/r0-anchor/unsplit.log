@@ -1,0 +1,4 @@
+unsplit cuda create 1029 ms; warm-up 1135 ms; gpu {'before': 1, 'after_create': 790, 'peak': 3390}
+  pass1: p50 156.4 p95 248.5 max 713.9 ms
+  pass2: p50 158.8 p95 268.0 max 693.7 ms
+  pass3: first p50 158.7, repeat p50 86.2, penalty p50 73.3 p95 86.4
