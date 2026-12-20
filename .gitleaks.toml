@@ -1,0 +1,26 @@
+# Used by the gate workflow: gitleaks' own secret rules plus addresses and paths that
+# name a machine. The canary rule proves on every run that the scan still finds things.
+title = "research gate"
+
+[extend]
+useDefault = true
+
+[[rules]]
+id = "home-path"
+description = "a home directory path"
+regex = '''/home/[a-z_][a-z0-9_-]*/'''
+
+[[rules]]
+id = "private-ipv4"
+description = "a private network address (not a pinned package version)"
+regex = '''(?:^|[^0-9.=]|[^=]=)(10\.\d{1,3}|192\.168|172\.(1[6-9]|2\d|3[01]))\.\d{1,3}\.\d{1,3}\b'''
+
+[[rules]]
+id = "tailnet-host"
+description = "a tailnet host name"
+regex = '''(?i)\b[a-z0-9-]+\.[a-z0-9-]+\.ts\.net\b'''
+
+[[rules]]
+id = "canary"
+description = "the gate's self-test"
+regex = '''zq0public0canar[y]'''
