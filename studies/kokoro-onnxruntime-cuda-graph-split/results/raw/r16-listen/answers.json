@@ -1,0 +1,113 @@
+{
+ "date": "2026-12-19",
+ "listener": "one person, the author",
+ "playback": "not recorded",
+ "blind": "A and B in random order, key withheld",
+ "level": "matched by integrated loudness",
+ "build": "fast decoder with TF32 off in the encoder (T2)",
+ "reference": "PyTorch, CPU",
+ "draw": "five largest MCD of 653 clips, five at random with seed 15",
+ "answers_same": 10,
+ "pairs": [
+  {
+   "pair": 1,
+   "id": "para-007#0",
+   "why": "worst",
+   "fast_build": "B",
+   "mcd_db": 1.41,
+   "gain_db": 0.058,
+   "seconds": 1.4,
+   "answer": "same"
+  },
+  {
+   "pair": 2,
+   "id": "long-pg11-p280b#3",
+   "why": "random",
+   "fast_build": "A",
+   "mcd_db": 0.83,
+   "gain_db": 0.154,
+   "seconds": 3.5,
+   "answer": "same"
+  },
+  {
+   "pair": 3,
+   "id": "long-pg84-p282",
+   "why": "random",
+   "fast_build": "B",
+   "mcd_db": 1.04,
+   "gain_db": 0.042,
+   "seconds": 28.4,
+   "answer": "same"
+  },
+  {
+   "pair": 4,
+   "id": "long-pg1342-p2480b#0",
+   "why": "random",
+   "fast_build": "A",
+   "mcd_db": 0.9,
+   "gain_db": 0.033,
+   "seconds": 1.4,
+   "answer": "same"
+  },
+  {
+   "pair": 5,
+   "id": "medium-013#2",
+   "why": "random",
+   "fast_build": "B",
+   "mcd_db": 0.78,
+   "gain_db": 0.032,
+   "seconds": 2.6,
+   "answer": "same"
+  },
+  {
+   "pair": 6,
+   "id": "short-049#0",
+   "why": "random",
+   "fast_build": "B",
+   "mcd_db": 0.92,
+   "gain_db": 0.062,
+   "seconds": 1.4,
+   "answer": "same"
+  },
+  {
+   "pair": 7,
+   "id": "short-075#0",
+   "why": "worst",
+   "fast_build": "B",
+   "mcd_db": 1.52,
+   "gain_db": 0.036,
+   "seconds": 1.6,
+   "answer": "same"
+  },
+  {
+   "pair": 8,
+   "id": "short-029#0",
+   "why": "worst",
+   "fast_build": "B",
+   "mcd_db": 1.53,
+   "gain_db": 0.047,
+   "seconds": 1.3,
+   "answer": "same"
+  },
+  {
+   "pair": 9,
+   "id": "medium-055#0",
+   "why": "worst",
+   "fast_build": "B",
+   "mcd_db": 1.56,
+   "gain_db": 0.037,
+   "seconds": 1.8,
+   "answer": "same"
+  },
+  {
+   "pair": 10,
+   "id": "short-001",
+   "why": "worst",
+   "fast_build": "A",
+   "mcd_db": 1.45,
+   "gain_db": 0.029,
+   "seconds": 1.8,
+   "answer": "same"
+  }
+ ]
+}

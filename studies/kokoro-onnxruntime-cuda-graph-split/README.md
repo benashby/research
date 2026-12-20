@@ -18,6 +18,10 @@ Time per streamed chunk (2, 4, 8 or 16 words) on an RTX 3090, over 400 chunks: t
 
 The flat decoder is 104.2 ms faster per chunk than the stock export (95% interval 102.9 to 105.5, bootstrap over the five paired trials). The comparison was registered before the run, in [results/raw/prereg.md](results/raw/prereg.md).
 
+## Does it sound the same?
+
+Compared with the PyTorch model on 653 clips, against marks written beforehand ([prereg-r15.md](results/raw/r15-audio/prereg-r15.md)): loudness, timbre, pitch, word errors and predicted naturalness passed. Length failed: 24 clips were 25 ms off. Turning TF32 off in the encoder brought all 653 back to the reference length at no measurable cost ([prereg-r16.md](results/raw/r16-enc-tf32/prereg-r16.md)). One listener answered "same" to ten of ten blind pairs.
+
 ## Reproduce the table
 
 From this folder, with Python 3 and NumPy. It reads the released trials and needs no GPU.
@@ -48,7 +52,7 @@ The first version measured a private 200-sentence corpus. Its runs appear only a
 
 ## Limits
 
-- The headline is from one RTX 3090 and one driver. The `b1-headline` folder holds the same runs on an RTX PRO 6000 Blackwell; other cards will differ.
+- The headline is from one RTX 3090 and one driver. The `b1-headline` and `b1r-headline` folders hold the same runs on an RTX PRO 6000 Blackwell; other cards will differ.
 - The machine was shared, so some trials overlapped other GPU work. The analysis reports all trials and a clean subset, and calls a result established only when both agree.
 - Timings are for one request at a time.
 

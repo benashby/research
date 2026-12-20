@@ -1,0 +1,1792 @@
+{
+ "whisper": "large-v3",
+ "builds": {
+  "n-P-items.npz": {
+   "n": 253,
+   "items": [
+    {
+     "id": "long-pg11-p020b",
+     "hyp": "oh how i wish i could shut up like a telescope i think i could if i only knew how to begin for you see so many out-of-the-way things had happened lately that alice had begun to think that very few things indeed were really impossible",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.533430099487305
+    },
+    {
+     "id": "long-pg11-p117",
+     "hyp": "How queer it seems, Alice said to herself, to be going messages for a rabbit. I suppose Dinah'll be sending me on messages next. And she began fancying the sort of thing that would happen. Miss Alice, come here directly and get ready for your walk. Coming in a minute, nurse, but I've got to see that the mouse doesn't get out. Only I don't think, Alice went on, that they'd let dinner stop in the house if it began ordering people about like that.",
+     "wer": 0.08888888888888889,
+     "cer": 0.03456221198156682,
+     "utmos": 4.504340648651123
+    },
+    {
+     "id": "long-pg11-p209",
+     "hyp": "She was a good deal frightened by this very sudden change, but she felt that there was no time to be lost, as she was shrinking rapidly, so she set to work at once to eat some of the other bit. Her chin was pressed so closely against her foot that there was hardly room to open her mouth, but she did it at last and managed to swallow a morsel of the left-hand bit.",
+     "wer": 0.02666666666666667,
+     "cer": 0.002793296089385475,
+     "utmos": 4.5202412605285645
+    },
+    {
+     "id": "long-pg11-p280b",
+     "hyp": "If I don't take this child away with me, thought Alice, they're sure to kill it in a day or two, wouldn't it be murder to leave it behind? She said the last words out loud, and the little thing grunted in reply, it had left off sneezing by this time. Don't grunt, said Alice, that's not at all a proper way of expressing yourself.",
+     "wer": 0.25806451612903225,
+     "cer": 0.16071428571428573,
+     "utmos": 4.5148138999938965
+    },
+    {
+     "id": "long-pg11-p423",
+     "hyp": "A large rose-tree stood near the entrance of the garden. The roses growing on it were white, but there were three gardeners at it, busily painting them red. Alice thought this a very curious thing, and she went nearer to watch them, and just as she came up to them she heard one of them say, Look out now, 5. Don't go splashing paint over me like that.",
+     "wer": 0.02857142857142857,
+     "cer": 0.005917159763313609,
+     "utmos": 4.516688823699951
+    },
+    {
+     "id": "long-pg1342-p1449",
+     "hyp": "Their engagements at Rosings were as frequent during the last week of her stay as they had been at first. The very last evening was spent there, and her ladyship again inquired minutely into the particulars of their journey, gave them directions as to the best method of packing, and was so urgent on the necessity of placing gowns in the only right way that Maria thought herself obliged, on her return, to undo all the work of the morning and pack her trunk afresh.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.516037940979004
+    },
+    {
+     "id": "long-pg1342-p1596b",
+     "hyp": "Respect, esteem, and confidence had vanished forever, and all his views of domestic happiness were overthrown. But Mr. Bennet was not of a disposition to seek comfort for the disappointment which his own imprudence had brought on in any of those pleasures, which too often console the unfortunate for their folly or their vice.",
+     "wer": 0.03636363636363636,
+     "cer": 0.003076923076923077,
+     "utmos": 4.529287815093994
+    },
+    {
+     "id": "long-pg1342-p1682",
+     "hyp": "They now walked on in silence, each of them deep in thought. Elizabeth was not comfortable, that was impossible, but she was flattered and pleased. His wish of introducing his sister to her was a compliment of the highest kind. They soon outstripped the others, and when they had reached the carriage, Mr. and Mrs. Gardner were half a quarter of a mile behind.",
+     "wer": 0.015625,
+     "cer": 0.0028011204481792717,
+     "utmos": 4.5283379554748535
+    },
+    {
+     "id": "long-pg1342-p1705b",
+     "hyp": "The suspicions, which had just arisen of Mr. Darcy and their niece, directed their observation towards each with an earnest, though guarded, inquiry, and they soon drew from those inquiries the full conviction that one of them at least knew what it was to love. Of the lady's sensations, they remained a little in doubt, but that the gentleman was overflowing with admiration was evident enough.",
+     "wer": 0.014925373134328358,
+     "cer": 0.002570694087403599,
+     "utmos": 4.5255842208862305
+    },
+    {
+     "id": "long-pg1342-p1770a",
+     "hyp": "Darcy made no answer. He seemed scarcely to hear her and was walking up and down the room in earnest meditation, his brow contracted, his air gloomy. Elizabeth soon observed and instantly understood it. Her power was sinking. Everything must sink under such a proof of family weakness, such an assurance of the deepest disgrace.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.534338474273682
+    },
+    {
+     "id": "long-pg1342-p1820a",
+     "hyp": "if i had been able said she to carry my point in going to brighton with all my family this would not have happened but poor dear lydia had nobody to take care of her why did the forsters ever let her go out of their sight i am sure there was some great neglect or other on their side for she is not the kind of girl to do such a thing if she had been well looked after",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.518476486206055
+    },
+    {
+     "id": "long-pg1342-p2095",
+     "hyp": "But the spiritless condition which this event threw her into was shortly relieved, and her mind opened again to the agitation of hope, by an article of news which then began to be in circulation. The housekeeper at Netherfield had received orders to prepare for the arrival of her master, who was coming down in a day or two, to shoot there for several weeks. Mrs. Bennet was quite in the fidgets. She looked at Jane, and smiled, and shook her head by turns.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.521264553070068
+    },
+    {
+     "id": "long-pg1342-p2480b",
+     "hyp": "But now suppose as much as you choose, give a loose to your fancy, indulge your imagination in every possible flight which the subject will afford, and unless you believe me actually married, you cannot greatly err. You must write again very soon, and praise him a great deal more than you did in your last. I thank you again and again for not going to the lakes. How could I be so silly as to wish it?",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.535046577453613
+    },
+    {
+     "id": "long-pg1342-p871a",
+     "hyp": "when at length they arose to take leave mrs bennet was most pressingly civil in her hope of seeing the whole family soon at longbourn and addressed herself particularly to mr bingley to assure him how happy he would make them by eating a family dinner with them at any time without the ceremony of a formal invitation",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.525215148925781
+    },
+    {
+     "id": "long-pg1400-p1707",
+     "hyp": "now the housekeeper was at that time clearing the table my guardian taking no heat of her but with the side of his face turned from her was leaning back in his chair biting the side of his forefinger and showing an interest in drummel that to me was quite inexplicable suddenly he clapped his large hand on the housekeeper s like a trap as she stretched it across the table so suddenly and smartly did he do this that we all stopped in our foolish contention Thank you for watching.",
+     "wer": 0.06896551724137931,
+     "cer": 0.05895196506550218,
+     "utmos": 4.529583930969238
+    },
+    {
+     "id": "long-pg1400-p2476b",
+     "hyp": "to the present moment i believe it to have been referable to some pure fire of generosity and disinterestedness in my love for her that i could not endure the thought of her stooping to that hound no doubt i should have been miserable whomsoever she had favored but a worthier object would have caused me a different kind and degree of distress",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.519469738006592
+    },
+    {
+     "id": "long-pg1400-p2613b",
+     "hyp": "out of such remembrances i brought into the light of the fire a half-formed terror that it might not be safe to be shut up there with him in the dead of the wild solitary night this dilated until it filled the room and impelled me to take a candle and go in and look at my dreadful burden",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.525018692016602
+    },
+    {
+     "id": "long-pg1400-p2614b",
+     "hyp": "Gradually, I slipped from the chair and lay on the floor. When I awoke without having parted in my sleep with the perception of my wretchedness, the clocks of the eastward churches were striking five, the candles were wasted out, the fire was dead, and the wind and rain intensified the thick black darkness.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.536467552185059
+    },
+    {
+     "id": "long-pg1400-p2669b",
+     "hyp": "My pleasure, I'll befer to see him do it. And blast you all. He wound up, looking round the room and snapping his fingers once with a loud snap. Blast you everyone, from the judge in his wig, to the colonist a-stirring up the dust. I'll show a better gentleman than the whole kit on you put together.",
+     "wer": 0.0967741935483871,
+     "cer": 0.030821917808219176,
+     "utmos": 4.526215553283691
+    },
+    {
+     "id": "long-pg1400-p2840b",
+     "hyp": "there was an air of reservation in the answer which increased my perplexity and the answer was that her maid believed she was only coming back at all for a little while i could make nothing of this except that it was meant that i should make nothing of it and i went home again in complete discomfiture",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.517595291137695
+    },
+    {
+     "id": "long-pg1400-p502a",
+     "hyp": "She laughed contemptuously, pushed me out, and locked the gate upon me. I went straight to Mr. Pumblechook's and was immensely relieved to find him not at home.",
+     "wer": 0.034482758620689655,
+     "cer": 0.006289308176100629,
+     "utmos": 4.533610820770264
+    },
+    {
+     "id": "long-pg1400-p673a",
+     "hyp": "He was a burly man of an exceedingly dark complexion, with an exceedingly large head and a corresponding large hand. He took my chin in his large hand and turned up my face to have a look at me by the light of the candle. He was prematurely bald on the top of his head and had bushy black eyebrows that wouldn't lie down but stood up bristling.",
+     "wer": 0.028985507246376812,
+     "cer": 0.0058823529411764705,
+     "utmos": 4.522649765014648
+    },
+    {
+     "id": "long-pg1400-p976a",
+     "hyp": "Again and again and again, my sister had traced upon the slate, a character that looked like a curious tea, and then with the utmost eagerness had called our attention to it as something she particularly wanted. I had in vain tried everything producible that began with a T, from tar to toast and tub. At length it had come into my head that the sign looked like a hammer, and on my lustily calling that word in my sister's ear, she had begun to hammer on the table and had expressed a qualified assent.",
+     "wer": 0.020833333333333332,
+     "cer": 0.006097560975609756,
+     "utmos": 4.521463394165039
+    },
+    {
+     "id": "long-pg1661-p1056a",
+     "hyp": "Yes, one of my natural enemies, or, shall I say, my natural prey. Briefly, Watson, I am in the midst of a very remarkable inquiry, and I have hoped to find a clue in the incoherent ramblings of these sots, as I have done before now.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.530813217163086
+    },
+    {
+     "id": "long-pg1661-p1484a",
+     "hyp": "She died just two years ago, and it is of her death that I wish to speak to you. You can understand that, living the life which I have described, we were little likely to see anyone of our own age and position. We had, however, an aunt, my mother's maiden sister, Miss Honoria Westvale, who lives near Harrow, and we were occasionally allowed to pay short visits at this lady's house.",
+     "wer": 0.04054054054054054,
+     "cer": 0.016172506738544475,
+     "utmos": 4.539770126342773
+    },
+    {
+     "id": "long-pg1661-p1510a",
+     "hyp": "He investigated the case with great care, for Dr. Roilett's conduct had long been notorious in the county, but he was unable to find any satisfactory cause of death. My evidence showed that the door had been fastened upon the inner side, and the windows were blocked by old-fashioned shutters with broad iron bars, which were secured every night.",
+     "wer": 0.03278688524590164,
+     "cer": 0.008695652173913044,
+     "utmos": 4.545432090759277
+    },
+    {
+     "id": "long-pg1661-p1715",
+     "hyp": "I took it up and glanced at it. Mr. Victor Hatherley, hydraulic engineer, 16A Victoria Street, third floor. That was the name, style, and abode of my morning visitor. I regret that I have kept you waiting, said I, sitting down in my library chair. You are fresh from a night journey, I understand, which is in itself a monotonous occupation.",
+     "wer": 0.03333333333333333,
+     "cer": 0.03134796238244514,
+     "utmos": 4.524214744567871
+    },
+    {
+     "id": "long-pg1661-p2135",
+     "hyp": "I should be happy to advance it without further parley from my own private purse, said I, were it not that the strain would be rather more than it could bear. If, on the other hand, I am to do it in the name of the firm, then in justice to my partner, I must insist that, even in your case, every businesslike precaution should be taken.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.534645080566406
+    },
+    {
+     "id": "long-pg1661-p323b",
+     "hyp": "Vincent Spalding seemed to know so much about it that I thought he might prove useful, so I just ordered him to put up the shutters for the day and to come right away with me. He was very willing to have a holiday, so we shut the business up and started off for the address that was given us in the advertisement.",
+     "wer": 0.015873015873015872,
+     "cer": 0.0032258064516129032,
+     "utmos": 4.521472454071045
+    },
+    {
+     "id": "long-pg1661-p507b",
+     "hyp": "father was a plumber in the tottenham court road and he left a tidy business behind him which mother carried on with mr hardy the foreman but when mr windebank came he made her sell the business for he was very superior being a traveler in wines they got 4 700 pounds for the goodwill and interest which wasn't near as much as father could have got if he had been alive",
+     "wer": 0.07042253521126761,
+     "cer": 0.013550135501355014,
+     "utmos": 4.5223283767700195
+    },
+    {
+     "id": "long-pg1661-p824b",
+     "hyp": "There were six of us, and we had a wild, free life of it, sticking up a station from time to time or stopping the wagons on the road to the diggings. Black Jack of Ballarat was the name I went under, and our party is still remembered in the colony as the Ballarat Gang.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.538069725036621
+    },
+    {
+     "id": "long-pg1661-p838b",
+     "hyp": "Some, too, have baffled his analytical skill, and would be, as narratives, beginnings without an ending, while others have been but partially cleared up, and have their explanations founded rather upon conjecture and surmise than on that absolute logical proof which was so dear to him.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.546021461486816
+    },
+    {
+     "id": "long-pg174-p111",
+     "hyp": "Lord Henry took up his hat and gloves. You are very pressing, Basil, but I am afraid I must go. I have promised to meet a man at the Orleans. Good-bye, Mr. Grey. Come and see me some afternoon in Curzon Street. I am nearly always at home at five o'clock. Write to me when you are coming. I should be sorry to miss you.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.527200222015381
+    },
+    {
+     "id": "long-pg174-p144a",
+     "hyp": "dorian gray listened open-eyed and wondering the spray of lilac fell from his hand upon the gravel a furry bee came and buzzed round it for a moment then it began to scramble all over the oval stellated globe of the tiny blossoms",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.5194597244262695
+    },
+    {
+     "id": "long-pg174-p1517",
+     "hyp": "There was a cry heard, and a crash. The cry was so horrible in its agony that the frightened servants woke and crept out of their rooms. Two gentlemen who were passing in the square below stopped and looked up at the great house. They walked on till they met a policeman and brought him back. The man rang the bell several times, but there was no answer. Except for a light in one of the top windows, the house was all dark. After a time, he went away and stood in an adjoining portico and watched.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.510907173156738
+    },
+    {
+     "id": "long-pg174-p394a",
+     "hyp": "well he seemed to think they were beyond his means laughed dorian by this time however the lights were being put out in the theater and i had to go he wanted me to try some cigars that he strongly recommended i declined the next night of course i arrived at the place again",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.5476226806640625
+    },
+    {
+     "id": "long-pg174-p416a",
+     "hyp": "How horrid you are, she is all the great heroines of the world in one. She is more than an individual. You laugh, but I tell you she has genius. I love her, and I must make her love me. You, who know all the secrets of life, tell me how to charm Sybil Vane to love me. I want to make Romeo jealous.",
+     "wer": 0.015625,
+     "cer": 0.006968641114982578,
+     "utmos": 4.5420708656311035
+    },
+    {
+     "id": "long-pg174-p436a",
+     "hyp": "He began to wonder whether we could ever make psychology so absolute a science that each little spring of life would be revealed to us. As it was, we always misunderstood ourselves and rarely understood others. Experience was of no ethical value. It was merely the name men gave to their mistakes.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.536332130432129
+    },
+    {
+     "id": "long-pg174-p756",
+     "hyp": "The painter felt strangely moved. The lad was infinitely dear to him, and his personality had been the great turning point in his art. He could not bear the idea of reproaching him anymore. After all, his indifference was probably merely a mood that would pass away. There was so much in him that was good, so much in him that was noble.",
+     "wer": 0.03125,
+     "cer": 0.0030303030303030303,
+     "utmos": 4.54304313659668
+    },
+    {
+     "id": "long-pg345-p062a",
+     "hyp": "When the calche stopped, the driver jumped down and held out his hand to assist me to alight. Again, I could not but notice his prodigious strength. His hand actually seemed like a steel vice that could have crushed mine if he had chosen. Then he took out my traps and placed them on the ground beside me as I stood close to a great door, old and studded with large iron nails, and sat in a projecting doorway of massive stone.",
+     "wer": 0.024390243902439025,
+     "cer": 0.004761904761904762,
+     "utmos": 4.526342868804932
+    },
+    {
+     "id": "long-pg345-p070",
+     "hyp": "Nay, sir, you are my guest, it is late and my people are not available, let me see to your comfort myself. He insisted on carrying my traps along the passage, and then up a great winding stair, and along another great passage, on whose stone floor our steps rang heavily. At the end of this he threw open a heavy door, and I rejoiced to see within a well-lit room in which a table was spread for supper, and on whose mighty hearth a great fire of logs, freshly replenished, flamed and flared.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.510616779327393
+    },
+    {
+     "id": "long-pg345-p1057b",
+     "hyp": "Will you therefore, instead of lunching with us, please come to breakfast at eight o'clock, if this be not too early for you? You can get away, if you are in a hurry, by the AXAC train, which will bring you to Paddington by axes. Do not answer this, as I shall take it that, if I do not hear, you will come to breakfast.",
+     "wer": 0.05970149253731343,
+     "cer": 0.029605263157894735,
+     "utmos": 4.5347723960876465
+    },
+    {
+     "id": "long-pg345-p1405",
+     "hyp": "It was an idiotic thing of me to do, and I ask your pardon, Mrs. Harker, most sincerely, I fear I must have frightened you terribly. But the fact is that whilst the professor was talking there came a big bat and sat on the windowsill. I have got such a horror of the damned brutes from recent events that I cannot stand them, and I went out to have a shot, as I have been doing of late of evenings, whenever I have seen one. You used to laugh at me for it then, Art.",
+     "wer": 0.020618556701030927,
+     "cer": 0.002188183807439825,
+     "utmos": 4.5131120681762695
+    },
+    {
+     "id": "long-pg345-p1766a",
+     "hyp": "Before they retired, the professor fixed up the room against any coming of the vampire and assured Mrs. Harker that she might rest in peace. She tried to school herself to the belief and, manifestly for her husband's sake, tried to seem content. It was a brave struggle and was, I think and believe, not without its reward. Van Helsing had placed at hand a bell, which either of them was to sound in case of any emergency.",
+     "wer": 0.012658227848101266,
+     "cer": 0.0024154589371980675,
+     "utmos": 4.517390251159668
+    },
+    {
+     "id": "long-pg345-p490",
+     "hyp": "be assured that he is well cared for he has won all hearts by his sweetness and gentleness he is truly getting on well and i have no doubt will in a few weeks be all himself but be careful of him for safety's sake there are i pray god and stector joseph and stay merry many many happy years for you both",
+     "wer": 0.0625,
+     "cer": 0.033444816053511704,
+     "utmos": 4.5368499755859375
+    },
+    {
+     "id": "long-pg345-p825",
+     "hyp": "It was now nearly one o'clock, and he and Van Helsing are sitting with her. I am to relieve them in a quarter of an hour, and I am entering this on Lucy's phonograph. Until six o'clock, they are to try to rest. I fear that tomorrow will end our watching, for the shock has been too great. The poor child cannot rally. God help us all.",
+     "wer": 0.043478260869565216,
+     "cer": 0.006269592476489028,
+     "utmos": 4.536856174468994
+    },
+    {
+     "id": "long-pg84-p026b",
+     "hyp": "The winter has been dreadfully severe, but the spring promises well, and it is considered as a remarkably early season, so that perhaps I may sail sooner than I expected. I shall do nothing rashly. You know me sufficiently to confide in my prudence and considerateness whenever the safety of others is committed to my care.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.542140007019043
+    },
+    {
+     "id": "long-pg84-p185b",
+     "hyp": "Your favorite school fellow, Louis Manoir, has suffered several misfortunes since the departure of Clerval from Geneva, but he has already recovered his spirits and is reported to be on the point of marrying a lively, pretty French woman, Madame Tavernier. She is a widow and much older than Manoir, but she is very much admired and a favorite with everybody.",
+     "wer": 0.06779661016949153,
+     "cer": 0.0057306590257879654,
+     "utmos": 4.538384437561035
+    },
+    {
+     "id": "long-pg84-p262b",
+     "hyp": "Could the domin who had, I did not for a minute doubt, murdered my brother also in his hellish sport have betrayed the innocent to death and ignominy? I could not sustain the horror of my situation, and when I perceived that the popular voice and the countenances of the judges had already condemned my unhappy victim, I rushed out of the court in agony. The tortures of the accused did not equal mine. She was sustained by innocence, but the fangs of remorse tore my bosom and would not forego their hold.",
+     "wer": 0.10465116279069768,
+     "cer": 0.07051282051282051,
+     "utmos": 4.5163493156433105
+    },
+    {
+     "id": "long-pg84-p282",
+     "hyp": "And on the morrow Justine died. Elizabeth's heartrending eloquence failed to move the judges from their settled conviction in the criminality of the saintly sufferer. My passionate and indignant appeals were lost upon them. And when I received their cold answers and heard the harsh, unfeeling reasoning of these men, my purposed avowal died away on my lips. Thus I might proclaim myself a madman, but not revoke the sentence passed upon my wretched victim. She perished on the scaffold as a murderess.",
+     "wer": 0.03529411764705882,
+     "cer": 0.004048582995951417,
+     "utmos": 4.445714950561523
+    },
+    {
+     "id": "long-pg84-p460b",
+     "hyp": "I felt emotions of gentleness and pleasure that had long appeared dead revive within me. Half surprised by the novelty of these sensations, I allowed myself to be borne away by them, and forgetting my solitude and deformity, dared to be happy. Soft tears again bedewed my cheeks, and I even raised my humid eyes with thankfulness towards the blessed sun, which bestowed such joy upon me.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.53928279876709
+    },
+    {
+     "id": "long-pg84-p723",
+     "hyp": "I pursued him, and for many months this has been my task. Guided by a slight clue, I followed the windings of the Rh\u00f4ne, but vainly. The blue Mediterranean appeared, and by a strange chance I saw the fiend enter by night and hide himself in a vessel bound for the Black Sea. I took my passage in the same ship, but he escaped, I know not how.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.539786338806152
+    },
+    {
+     "id": "long-pg84-p789a",
+     "hyp": "i was at first touched by the expressions of his misery yet when i called to mind what frankenstein had said of his powers of eloquence and persuasion and when i again cast my eyes on the lifeless form of my friend indignation was rekindled within me wretch i said it is well that you come here to whine over the desolation that you have made",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.525012969970703
+    },
+    {
+     "id": "long-pg98-p1150",
+     "hyp": "No, dear Dr. Manette. Like you, a voluntary exile from France. Like you, driven from it by its distractions, oppressions, and miseries. Like you, striving to live away from it by my own exertions and trusting in a happier future. I look only to sharing your fortunes, sharing your life and home, and being faithful to you to the death. Not to divide with Lucy her privilege as your child, companion, and friend, but to come in aid of it and bind her closer to you, if such a thing can be.",
+     "wer": 0.010869565217391304,
+     "cer": 0.004219409282700422,
+     "utmos": 4.503077983856201
+    },
+    {
+     "id": "long-pg98-p1354b",
+     "hyp": "Looking that way, Mr. Cruncher made out that some kind of funeral was coming along, and that there was popular objection to this funeral, which engendered uproar.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.53513765335083
+    },
+    {
+     "id": "long-pg98-p2099a",
+     "hyp": "He knew very well that in his horror of the deed which had culminated the bad deeds and bad reputation of the old family house, in his resentful suspicions of his uncle, and in the aversion with which his conscience regarded the crumbling fabric that he was supposed to uphold, he had acted imperfectly.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.530548095703125
+    },
+    {
+     "id": "long-pg98-p2127a",
+     "hyp": "The traveler fared slowly on his way, who fared towards Paris from England in the autumn of the year 1700 and 92. More than enough of bad roads, bad equipages, and bad horses, he would have encountered to delay him, though the fallen and unfortunate king of France had been upon his throne in all his glory. But the changed times were fraught with other obstacles than these.",
+     "wer": 0.045454545454545456,
+     "cer": 0.019444444444444445,
+     "utmos": 4.527080059051514
+    },
+    {
+     "id": "long-pg98-p2404a",
+     "hyp": "His bloated jailer, who wore spectacles to read with, glanced over them to assure himself that he had taken his place and went through the list, making a similar short pause at each name. There were 23 names, but only 20 were responded to. For one of the prisoners, so summoned had died in jail and been forgotten, and two had already been guillotined and forgotten.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.524692535400391
+    },
+    {
+     "id": "long-pg98-p2936",
+     "hyp": "It was as late as 7 o'clock when he awoke refreshed and went out into the streets again. As he passed along towards St. Antoine, he stopped at a shop window where there was a mirror and slightly altered the disordered arrangement of his loose cravat and his coat collar and his wild hair. This done, he went on direct to Defarge, S., and went in.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.534438133239746
+    },
+    {
+     "id": "long-pg98-p707a",
+     "hyp": "Sidney Carton, idlist and most unpromising of men, was Stryver's great ally. What the two drank together, between Hilary Term and Michaelmas, might have floated a king's ship.",
+     "wer": 0.13333333333333333,
+     "cer": 0.023952095808383235,
+     "utmos": 4.5370659828186035
+    },
+    {
+     "id": "long-pg98-p707c",
+     "hyp": "at last it began to get about among such as were interested in the matter that although sydney carton would never be a lion he was an amazingly good jackal and that he rendered suit and service to stryver in that humble capacity",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.533646583557129
+    },
+    {
+     "id": "medium-001",
+     "hyp": "Today will be mostly sunny with a high of 71, though clouds should roll in by evening and there's a slight chance of a shower after midnight.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.533087730407715
+    },
+    {
+     "id": "medium-003",
+     "hyp": "Tomorrow morning starts cold, around 34 degrees, but it warms up quickly and should reach the mid-50s by lunchtime.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.538969993591309
+    },
+    {
+     "id": "medium-005",
+     "hyp": "The pollen count is high today, mostly from grass, so if you have allergies you may want to keep the windows closed.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.525507926940918
+    },
+    {
+     "id": "medium-007",
+     "hyp": "The UV index peaks at 8 around 1 o'clock, which is very high, so sunscreen and a hat would be a good idea.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.544230937957764
+    },
+    {
+     "id": "medium-009",
+     "hyp": "It's warmer than usual for December, about 12 degrees above average, and that should last until Wednesday.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.533517360687256
+    },
+    {
+     "id": "medium-011",
+     "hyp": "Your pasta timer has two minutes left, which is a good moment to save a cup of the cooking water before you drain it.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.539260387420654
+    },
+    {
+     "id": "medium-013",
+     "hyp": "The tea timer is done, and since you asked for a strong cup, you could leave the bag in for another minute.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.536045074462891
+    },
+    {
+     "id": "medium-015",
+     "hyp": "Your alarm is set for 6.30 on weekdays and 8 on weekends, and I'll start the light slowly 10 minutes before.",
+     "wer": 0.09090909090909091,
+     "cer": 0.018518518518518517,
+     "utmos": 4.514682292938232
+    },
+    {
+     "id": "medium-017",
+     "hyp": "Melt the butter over low heat, then add the garlic and stir for about a minute, until it smells fragrant but hasn't browned.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.515753269195557
+    },
+    {
+     "id": "medium-019",
+     "hyp": "The soup is ready when the lentils are soft and the carrots break apart easily with a spoon, usually about 25 minutes in.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.545517444610596
+    },
+    {
+     "id": "medium-021",
+     "hyp": "You can freeze the leftover dough for up to three months. Just wrap it tightly and label it with the date.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.522427558898926
+    },
+    {
+     "id": "medium-023",
+     "hyp": "Season the chicken on both sides, let it rest for 15 minutes, then sear it skin side down until it's golden and crisp.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.51524543762207
+    },
+    {
+     "id": "medium-025",
+     "hyp": "The bread is done when it sounds hollow if you tap the bottom, and the inside should read about 200 degrees.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.532232761383057
+    },
+    {
+     "id": "medium-027",
+     "hyp": "That song was Paper Lanterns by the Wren Quartet from an album they recorded in a church in 1998.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.508918285369873
+    },
+    {
+     "id": "medium-029",
+     "hyp": "Would you like me to keep playing similar music after this album ends, or should I stop when it's finished?",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.505070686340332
+    },
+    {
+     "id": "medium-031",
+     "hyp": "The composer wrote this piece when she was only 19, and it was first performed in a small hall in Vienna.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.493788719177246
+    },
+    {
+     "id": "medium-033",
+     "hyp": "Your calendar is fairly quiet today. A dentist appointment at 10, lunch with Jordan at half past 12, and nothing after 3.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.5557780265808105
+    },
+    {
+     "id": "medium-035",
+     "hyp": "You have a conflict on Thursday because the parent-teacher meeting overlaps with your piano lesson by about 20 minutes.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.5379719734191895
+    },
+    {
+     "id": "medium-037",
+     "hyp": "Your flight is on Saturday morning, so I've set a reminder the night before to check in and pack your charger.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.5095744132995605
+    },
+    {
+     "id": "medium-039",
+     "hyp": "Would you like me to block out an hour each weekday morning for exercise, starting next Monday?",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.523950576782227
+    },
+    {
+     "id": "medium-041",
+     "hyp": "The quickest way there right now is the Coastal Road, which takes about 25 minutes since the highway has roadworks.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.5313401222229
+    },
+    {
+     "id": "medium-043",
+     "hyp": "If you leave now, you should arrive about 10 minutes early, but traffic is building near the bridge.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.526778697967529
+    },
+    {
+     "id": "medium-045",
+     "hyp": "Keep going straight through the roundabout, then take the second left. The parking area is just past the church.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.531076431274414
+    },
+    {
+     "id": "medium-047",
+     "hyp": "The hiking trail starts at the north end of the car park, and the full loop is about four and a half miles.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.517697334289551
+    },
+    {
+     "id": "medium-049",
+     "hyp": "The Great Wall isn't actually visible from space with the naked eye, despite what a lot of people say.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.515385150909424
+    },
+    {
+     "id": "medium-051",
+     "hyp": "The shortest war on record lasted somewhere between 38 and 45 minutes in 1896.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.540676116943359
+    },
+    {
+     "id": "medium-053",
+     "hyp": "A single cloud can weigh more than a million pounds, but the water is spread out over such a large space that it floats.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.514061450958252
+    },
+    {
+     "id": "medium-055",
+     "hyp": "Butterflies taste with their feet, which helps them figure out whether a leaf is a good place to lay their eggs.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.534244537353516
+    },
+    {
+     "id": "medium-057",
+     "hyp": "There are more possible arrangements of a deck of cards than there are atoms on Earth, by a very wide margin.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.513774394989014
+    },
+    {
+     "id": "medium-059",
+     "hyp": "One pound of butter is about 450 grams, so half a pound would be roughly 225 grams.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.533336162567139
+    },
+    {
+     "id": "medium-061",
+     "hyp": "If you're converting cups to grams for flour, one cup is roughly 125 grams, though it depends how you scoop it.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.537092685699463
+    },
+    {
+     "id": "medium-063",
+     "hyp": "A liter is a little more than a quart, about 1.06 quarts, so the two are close enough for most recipes.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.530191421508789
+    },
+    {
+     "id": "medium-065",
+     "hyp": "Okay, I'll remind you to move the car before 8 tomorrow morning, since street cleaning starts at 9.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.521540641784668
+    },
+    {
+     "id": "medium-067",
+     "hyp": "You asked me to remind you about the plants, so here it is. The ferns need water, but the cactus can wait.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.532688617706299
+    },
+    {
+     "id": "medium-069",
+     "hyp": "I'll remind you to take your medicine at 8 every evening, and I'll check again at 9 if you haven't confirmed.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.502992630004883
+    },
+    {
+     "id": "medium-071",
+     "hyp": "I've turned the living room lights down to 30% and switched them to a warm color for movie night.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.530630111694336
+    },
+    {
+     "id": "medium-073",
+     "hyp": "The porch light will come on at sunset, which is at 4.52 today, and switch off at 11.",
+     "wer": 0.05555555555555555,
+     "cer": 0.012345679012345678,
+     "utmos": 4.5150065422058105
+    },
+    {
+     "id": "medium-075",
+     "hyp": "The kitchen lights don't seem to be responding, so you might want to check that the switch on the wall is on.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.50602388381958
+    },
+    {
+     "id": "medium-077",
+     "hyp": "Okay, everything is off except the night light in the nursery, which I've left at 10%.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.5130815505981445
+    },
+    {
+     "id": "medium-079",
+     "hyp": "That's a big question, so I'll give you the short version first, and you can ask for more detail on any part.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.492483139038086
+    },
+    {
+     "id": "medium-081",
+     "hyp": "The library is open until 8 tonight, and tomorrow it opens at 10, since it's a Saturday.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.520198822021484
+    },
+    {
+     "id": "medium-083",
+     "hyp": "A good rule for houseplants is to water when the top inch of soil is dry, and less often in the winter.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.528277397155762
+    },
+    {
+     "id": "medium-085",
+     "hyp": "Most experts suggest about seven to nine hours of sleep for adults, but what matters most is keeping a regular schedule.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.526717185974121
+    },
+    {
+     "id": "medium-087",
+     "hyp": "Okay, here's the plan for Saturday. Groceries at 9, the hardware store after that, and lunch with Sam and Lucy at 1.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.532536029815674
+    },
+    {
+     "id": "medium-089",
+     "hyp": "Your shopping list has eggs, milk, two lemons, a bag of rice, and the dish soap you mentioned yesterday.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.533920764923096
+    },
+    {
+     "id": "medium-091",
+     "hyp": "You've already got olive oil on the list, so I've just added a note to get the larger bottle this time.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.4692792892456055
+    },
+    {
+     "id": "medium-093",
+     "hyp": "Hey Marcus, your sister called while you were out, and she said she'll try again after dinner.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.507402420043945
+    },
+    {
+     "id": "medium-095",
+     "hyp": "Hi Noah, it's time for bed in 15 minutes, so this is a good moment to finish up and brush your teeth.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.516195297241211
+    },
+    {
+     "id": "medium-097",
+     "hyp": "Good night, everyone. I've locked the front door, turned off the lights, and set the alarm for 7.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.52028751373291
+    },
+    {
+     "id": "medium-099",
+     "hyp": "Well, it depends on the size of the room, but a rough guide is one light for every 50 square feet.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.52752161026001
+    },
+    {
+     "id": "medium-101",
+     "hyp": "Sorry, I didn't catch the last part. Did you want the timer for 30 minutes or for 3?",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.524044990539551
+    },
+    {
+     "id": "medium-103",
+     "hyp": "Oh, good catch. The recipe says tablespoons, not teaspoons, so you'll need three times as much vanilla.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.530455589294434
+    },
+    {
+     "id": "medium-105",
+     "hyp": "No, nothing's scheduled for tonight, so you're free after work, unless you want me to add something.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.522659778594971
+    },
+    {
+     "id": "medium-107",
+     "hyp": "Twinkle, twinkle, little star is a good one to start with, and then we can try the one about the moon.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.534664154052734
+    },
+    {
+     "id": "medium-109",
+     "hyp": "The capital of Australia is Canberra, not Sydney, and it was chosen partly as a compromise between Sydney and Melbourne.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.533717632293701
+    },
+    {
+     "id": "medium-111",
+     "hyp": "A hummingbird's heart can beat more than a thousand times a minute, which is one reason they need to eat so often.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.5156989097595215
+    },
+    {
+     "id": "medium-113",
+     "hyp": "The tallest tree on record is a Coast Redwood in California, at roughly 380 feet.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.525117874145508
+    },
+    {
+     "id": "medium-115",
+     "hyp": "It takes about 2 minutes to soft-boil a quail egg, compared with about 6 minutes for a hen's egg.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.4980034828186035
+    },
+    {
+     "id": "medium-117",
+     "hyp": "I've set a gentle timer for your nap, 25 minutes, and I'll play soft chimes rather than the usual alarm.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.523007392883301
+    },
+    {
+     "id": "medium-119",
+     "hyp": "I've started the countdown for your workout. 40 seconds on, 20 seconds off for 8 rounds.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.529076099395752
+    },
+    {
+     "id": "medium-121",
+     "hyp": "To make a simple vinaigrette, whisk three parts oil with one part vinegar, then add a little mustard, salt, and pepper.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.508821964263916
+    },
+    {
+     "id": "medium-123",
+     "hyp": "For crispier roast potatoes, parboil them first, shake them in the pan to rough up the edges, and roast them in hot oil.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.490721225738525
+    },
+    {
+     "id": "medium-125",
+     "hyp": "You can tell the oil is hot enough when a small cube of bread turns golden in about 30 seconds.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.523499488830566
+    },
+    {
+     "id": "medium-127",
+     "hyp": "I'm playing a sleep playlist with gentle piano, and I've set it to stop automatically after 45 minutes.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.516274452209473
+    },
+    {
+     "id": "medium-129",
+     "hyp": "This next song is a cover. The original was written in the 60s, but this version is slower and more relaxed.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.523763656616211
+    },
+    {
+     "id": "medium-131",
+     "hyp": "Your podcast is paused at 23 minutes. Would you like to keep listening or switch to something else?",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.511488437652588
+    },
+    {
+     "id": "medium-133",
+     "hyp": "You've got a free hour between 2 and 3 tomorrow, which might be a good time for that phone call.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.518411636352539
+    },
+    {
+     "id": "medium-135",
+     "hyp": "I've shared the dinner plans with Chloe and Ben, and Chloe has already said yes.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.503746032714844
+    },
+    {
+     "id": "medium-137",
+     "hyp": "Walking to the beach takes about 25 minutes, mostly downhill, and there's a calf about halfway there.",
+     "wer": 0.05555555555555555,
+     "cer": 0.020202020202020204,
+     "utmos": 4.543042182922363
+    },
+    {
+     "id": "medium-139",
+     "hyp": "There's a free car park two streets away from the theater, which is usually quieter than the one out front.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.544808864593506
+    },
+    {
+     "id": "medium-141",
+     "hyp": "The bike path is the most direct way, about three miles, and it's flat apart from one short hill near the school.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.530025005340576
+    },
+    {
+     "id": "medium-143",
+     "hyp": "Minus 40 is the same in Celsius and Fahrenheit, which is the only point where the two scales meet.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.531241416931152
+    },
+    {
+     "id": "medium-145",
+     "hyp": "A stone is 14 pounds, so 11 stone would be about 154 pounds, or 70 kilograms.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.52746057510376
+    },
+    {
+     "id": "medium-147",
+     "hyp": "Your recycling goes out tonight, and the garden waste goes out next week, so just the blue bin this time.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.523543357849121
+    },
+    {
+     "id": "medium-149",
+     "hyp": "Okay, I'll remind you every two hours to stand up and stretch, but only between 9 and 5 on weekdays.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.532829284667969
+    },
+    {
+     "id": "medium-151",
+     "hyp": "I've set all the lights to match the sunset, so they'll slowly warm up and dim over the next hour.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.501972675323486
+    },
+    {
+     "id": "medium-153",
+     "hyp": "That's a tough one to answer precisely, but most sources put it somewhere between 10 and 12,000 years ago.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.523329257965088
+    },
+    {
+     "id": "micro-001",
+     "hyp": "Mammal.",
+     "wer": null,
+     "cer": null,
+     "utmos": 2.9993155002593994
+    },
+    {
+     "id": "micro-003",
+     "hyp": "Got it.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.169361591339111
+    },
+    {
+     "id": "micro-005",
+     "hyp": "Yes, go ahead.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.473175525665283
+    },
+    {
+     "id": "micro-007",
+     "hyp": "Okay done.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.441884994506836
+    },
+    {
+     "id": "micro-009",
+     "hyp": "Okay.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.177953720092773
+    },
+    {
+     "id": "micro-011",
+     "hyp": "Yes.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.267088890075684
+    },
+    {
+     "id": "micro-013",
+     "hyp": "Done.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.026778221130371
+    },
+    {
+     "id": "micro-015",
+     "hyp": "Of course.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.291170120239258
+    },
+    {
+     "id": "micro-017",
+     "hyp": "Just a moment.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.418779373168945
+    },
+    {
+     "id": "micro-019",
+     "hyp": "Let me check.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.399255275726318
+    },
+    {
+     "id": "micro-021",
+     "hyp": "Will do.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.405317783355713
+    },
+    {
+     "id": "micro-023",
+     "hyp": "Good night.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.334526062011719
+    },
+    {
+     "id": "micro-025",
+     "hyp": "No problem.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.42971134185791
+    },
+    {
+     "id": "micro-027",
+     "hyp": "Emil.",
+     "wer": null,
+     "cer": null,
+     "utmos": 3.0098958015441895
+    },
+    {
+     "id": "micro-029",
+     "hyp": "Ah, I see.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 3.4135189056396484
+    },
+    {
+     "id": "micro-031",
+     "hyp": "Hello there.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 3.8734753131866455
+    },
+    {
+     "id": "micro-033",
+     "hyp": "Bye for now.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.387046813964844
+    },
+    {
+     "id": "micro-035",
+     "hyp": "Right away.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.275549411773682
+    },
+    {
+     "id": "micro-037",
+     "hyp": "Here you go.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.360500335693359
+    },
+    {
+     "id": "micro-039",
+     "hyp": "Absolutely.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.353255271911621
+    },
+    {
+     "id": "micro-041",
+     "hyp": "I'm not sure.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.405083656311035
+    },
+    {
+     "id": "micro-043",
+     "hyp": "Fair enough.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.0520243644714355
+    },
+    {
+     "id": "micro-045",
+     "hyp": "Great.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.070398330688477
+    },
+    {
+     "id": "micro-047",
+     "hyp": "Nice.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.009058952331543
+    },
+    {
+     "id": "micro-049",
+     "hyp": "Oops",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.060465335845947
+    },
+    {
+     "id": "micro-051",
+     "hyp": "Say again.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.318748950958252
+    },
+    {
+     "id": "micro-053",
+     "hyp": "Anything else?",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.243051052093506
+    },
+    {
+     "id": "micro-055",
+     "hyp": "Ready when you are.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.33345890045166
+    },
+    {
+     "id": "micro-057",
+     "hyp": "Timer cancelled.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.38139009475708
+    },
+    {
+     "id": "para-001",
+     "hyp": "Good morning. It's a little after 7, and it's a cool, clear start to the day at about 45 degrees. It should warm up to the low 60s by the afternoon, with a light breeze from the west and no rain in the forecast. Your first event is a call at 9.30, then you have a free stretch until lunch with Priya at half past 12. I've also noticed the recycling goes out tonight, so I've added that to your evening reminders.",
+     "wer": 0.011627906976744186,
+     "cer": 0.0024691358024691358,
+     "utmos": 4.519681930541992
+    },
+    {
+     "id": "para-003",
+     "hyp": "Okay, your timers are all set for dinner. The chicken is in the oven with 40 minutes left, the potatoes have 25 minutes, and the green beans have 8. When the bean timer goes off, I'll remind you to start the gravy, since that only takes a few minutes. If you need to step away, just ask me how long is left on any of them, and I can pause or add time whenever you want.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.541768550872803
+    },
+    {
+     "id": "para-005",
+     "hyp": "Sure, here's a quick summary of how a rainbow forms. Sunlight is made up of many colors, and when it enters a raindrop, it bends slightly. Each color bends by a different amount, so the light spreads out. It then reflects off the back of the drop and bends again on the way out. That's why you always see a rainbow with the sun behind you, and why the colors always appear in the same order.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.531286716461182
+    },
+    {
+     "id": "para-007",
+     "hyp": "I've put together a playlist for your dinner party. It starts with some gentle jazz while people arrive, moves into a bit of soul and funk once everyone's eating, and then winds down with acoustic covers later in the evening. It runs for about three and a half hours, so it should cover the whole night. If you'd rather skip anything, just say next, and I'll make a note of it for next time.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.529443264007568
+    },
+    {
+     "id": "para-009",
+     "hyp": "Converting between Fahrenheit and Celsius is easier than it looks. To go from Celsius to Fahrenheit, multiply by 9, divide by 5, and add 32. To go the other way, subtract 32 first, then multiply by 5 and divide by 9. A rough shortcut is to double the Celsius number and add 30, which gets you close for everyday temperatures. So 20 degrees Celsius is about 70 Fahrenheit, and 10 degrees is about 50.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.531435012817383
+    },
+    {
+     "id": "para-011",
+     "hyp": "The Moon doesn't make its own light. What we see is sunlight bouncing off its surface, which is mostly gray rock and dust. As the Moon travels around the Earth, which takes about a month, we see different amounts of its sunlit side. That's what gives us the phases, from a thin crescent to a full Moon and back again. A full Moon happens when the Earth sits roughly between the Sun and the Moon.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.524265289306641
+    },
+    {
+     "id": "para-013",
+     "hyp": "I've added everything for the weekend to your shopping list. For the barbecue on Saturday, that's burger buns, a bag of charcoal, two kinds of cheese, tomatoes, lettuce, and a big bottle of lemonade. For Sunday's breakfast, I've added eggs, bacon, mushrooms, and a loaf of sourdough. You already have ketchup and mustard, so I've left those off. The list has 14 items in total, and I've grouped them by aisle.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.518887996673584
+    },
+    {
+     "id": "para-015",
+     "hyp": "Most people need between 7 and 9 hours of sleep, but how well you sleep matters as much as how long. A few things that tend to help are keeping a regular bedtime, even at weekends, keeping the bedroom cool and dark, and avoiding screens for the last half hour before bed. Caffeine can stay in your system for 6 hours or more, so an afternoon coffee might still be affecting you at night.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.534758567810059
+    },
+    {
+     "id": "para-017",
+     "hyp": "The story behind the sandwich is a fun one. It's named after the fourth earl of Sandwich, an 18th-century English aristocrat. The popular version says he asked for meat between two slices of bread so he could keep playing cards without stopping for a meal. Historians aren't completely sure that's true, and he may simply have been working at his desk. Either way, the name stuck, and people had been eating bread with fillings long before him.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.51885986328125
+    },
+    {
+     "id": "para-019",
+     "hyp": "Here's what the next few days look like. Tomorrow is busy, with a dentist appointment at 9, the team lunch at noon, and Leo's swimming lesson at 5. Wednesday is much lighter, with only a call in the afternoon, so it might be a good day for errands. On Thursday the electrician is coming between 8 and 10, and in the evening you have tickets for the play. Friday is completely free so far.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.540836334228516
+    },
+    {
+     "id": "short-001",
+     "hyp": "It's sunny right now.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.412513256072998
+    },
+    {
+     "id": "short-003",
+     "hyp": "Tomorrow looks cloudy, with a high of 62.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.52120304107666
+    },
+    {
+     "id": "short-005",
+     "hyp": "There's a frost warning until 9 in the morning.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.499995231628418
+    },
+    {
+     "id": "short-007",
+     "hyp": "It's currently 58 degrees outside.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.472469806671143
+    },
+    {
+     "id": "short-009",
+     "hyp": "Snow is likely on Thursday, so plan ahead.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.529224872589111
+    },
+    {
+     "id": "short-011",
+     "hyp": "Humidity is high today, around 80%.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.510524749755859
+    },
+    {
+     "id": "short-013",
+     "hyp": "Your timer is set for 10 minutes.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.48153018951416
+    },
+    {
+     "id": "short-015",
+     "hyp": "Three minutes left on the egg timer.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.485983848571777
+    },
+    {
+     "id": "short-017",
+     "hyp": "Which timer should I cancel, the oven or the tea?",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.517136096954346
+    },
+    {
+     "id": "short-019",
+     "hyp": "The bread timer has 12 minutes to go.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.491451740264893
+    },
+    {
+     "id": "short-021",
+     "hyp": "Should I set it for 20 or 25 minutes?",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.490082263946533
+    },
+    {
+     "id": "short-023",
+     "hyp": "Alarm snoozed for nine minutes.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.4799275398254395
+    },
+    {
+     "id": "short-025",
+     "hyp": "Preheat the oven to 350 degrees.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.51353645324707
+    },
+    {
+     "id": "short-027",
+     "hyp": "Next, whisk the eggs until they're frothy.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.474173069000244
+    },
+    {
+     "id": "short-029",
+     "hyp": "Let it simmer for about 15 minutes.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.446116924285889
+    },
+    {
+     "id": "short-031",
+     "hyp": "The recipe serves 4 people.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.453474998474121
+    },
+    {
+     "id": "short-033",
+     "hyp": "That's one tablespoon of olive oil.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.4476752281188965
+    },
+    {
+     "id": "short-035",
+     "hyp": "The dough needs to rest for an hour.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.505619525909424
+    },
+    {
+     "id": "short-037",
+     "hyp": "Taste it and add more pepper if you like.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.4523162841796875
+    },
+    {
+     "id": "short-039",
+     "hyp": "Here's a playlist for cooking.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.441145896911621
+    },
+    {
+     "id": "short-041",
+     "hyp": "That song is called Blue Harbor.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.468793869018555
+    },
+    {
+     "id": "short-043",
+     "hyp": "Shuffling your favorites.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.464053630828857
+    },
+    {
+     "id": "short-045",
+     "hyp": "Resuming where you left off.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.389039039611816
+    },
+    {
+     "id": "short-047",
+     "hyp": "This track is from 1974.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.502564907073975
+    },
+    {
+     "id": "short-049",
+     "hyp": "You have a dentist appointment at 3.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.491815567016602
+    },
+    {
+     "id": "short-051",
+     "hyp": "Tomorrow is clear until 2 o'clock.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.495038032531738
+    },
+    {
+     "id": "short-053",
+     "hyp": "Is that 7 in the morning or 7 at night?",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.473868370056152
+    },
+    {
+     "id": "short-055",
+     "hyp": "Nothing is scheduled for Sunday.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.517971992492676
+    },
+    {
+     "id": "short-057",
+     "hyp": "Daniel's birthday is next Tuesday.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.5153679847717285
+    },
+    {
+     "id": "short-059",
+     "hyp": "I've moved yoga to Thursday morning.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.489129066467285
+    },
+    {
+     "id": "short-061",
+     "hyp": "Turn left at the second light.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.499400615692139
+    },
+    {
+     "id": "short-063",
+     "hyp": "The library is two miles away.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.463253021240234
+    },
+    {
+     "id": "short-065",
+     "hyp": "The fastest route takes Oak Avenue.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.498312473297119
+    },
+    {
+     "id": "short-067",
+     "hyp": "The pharmacy closes at 9 tonight.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.503087043762207
+    },
+    {
+     "id": "short-069",
+     "hyp": "driving their takes about 20 minutes.",
+     "wer": 0.16666666666666666,
+     "cer": 0.05555555555555555,
+     "utmos": 4.48812198638916
+    },
+    {
+     "id": "short-071",
+     "hyp": "Do you want walking or driving directions?",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.5219526290893555
+    },
+    {
+     "id": "short-073",
+     "hyp": "Octopuses have three hearts.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.493310928344727
+    },
+    {
+     "id": "short-075",
+     "hyp": "Honey never really spoils.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.489924907684326
+    },
+    {
+     "id": "short-077",
+     "hyp": "Venus spins in the opposite direction to most planets.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.501957416534424
+    },
+    {
+     "id": "short-079",
+     "hyp": "The Eiffel Tower grows a little taller in summer.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.508587837219238
+    },
+    {
+     "id": "short-081",
+     "hyp": "Light from the sun takes about eight minutes to reach us.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.478555679321289
+    },
+    {
+     "id": "short-083",
+     "hyp": "That's roughly 2.2 pounds.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.50323486328125
+    },
+    {
+     "id": "short-085",
+     "hyp": "10 kilometers is about 6.2 miles.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.5192179679870605
+    },
+    {
+     "id": "short-087",
+     "hyp": "A foot is 12 inches.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.429935932159424
+    },
+    {
+     "id": "short-089",
+     "hyp": "A tablespoon is three teaspoons.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.465651512145996
+    },
+    {
+     "id": "short-091",
+     "hyp": "Half a gallon is roughly 1.9 liters.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.510860443115234
+    },
+    {
+     "id": "short-093",
+     "hyp": "Reminder set for tomorrow at 8.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.497341156005859
+    },
+    {
+     "id": "short-095",
+     "hyp": "You asked me to remind you about the library books.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.4839935302734375
+    },
+    {
+     "id": "short-097",
+     "hyp": "I've deleted that reminder.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.3803911209106445
+    },
+    {
+     "id": "short-099",
+     "hyp": "Remember to call your mom tonight.",
+     "wer": 0.16666666666666666,
+     "cer": 0.030303030303030304,
+     "utmos": 4.502956390380859
+    },
+    {
+     "id": "short-101",
+     "hyp": "Turning on the kitchen lights.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.487913131713867
+    },
+    {
+     "id": "short-103",
+     "hyp": "Dimming the bedroom lights.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.461697578430176
+    },
+    {
+     "id": "short-105",
+     "hyp": "All the lights are off now.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.423075199127197
+    },
+    {
+     "id": "short-107",
+     "hyp": "Setting the lights to a warm white.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.483372688293457
+    },
+    {
+     "id": "short-109",
+     "hyp": "turning the lamp blue just for fun.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.509872913360596
+    },
+    {
+     "id": "short-111",
+     "hyp": "I'm still thinking about that one.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.499458312988281
+    },
+    {
+     "id": "short-113",
+     "hyp": "Here's what I found.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.473884105682373
+    },
+    {
+     "id": "short-115",
+     "hyp": "Could you spell the name for me?",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.440183639526367
+    },
+    {
+     "id": "short-117",
+     "hyp": "That's a good question.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.495166301727295
+    },
+    {
+     "id": "short-119",
+     "hyp": "Here's a quick answer, and then some details.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.496445178985596
+    },
+    {
+     "id": "short-121",
+     "hyp": "Okay, I've added milk and eggs to the list.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.472824573516846
+    },
+    {
+     "id": "short-123",
+     "hyp": "Eggs are already on the list.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.400855541229248
+    },
+    {
+     "id": "short-125",
+     "hyp": "What should I call the new list?",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.469967842102051
+    },
+    {
+     "id": "short-127",
+     "hyp": "It's a quarter to midnight.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.4328203201293945
+    },
+    {
+     "id": "short-129",
+     "hyp": "There are 12 days until the holiday.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.497973442077637
+    },
+    {
+     "id": "short-131",
+     "hyp": "Your package should arrive by Friday.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.493473052978516
+    },
+    {
+     "id": "short-133",
+     "hyp": "The final score was 3 to 1.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.487598419189453
+    },
+    {
+     "id": "short-135",
+     "hyp": "Good morning, she said. Is the coffee ready?",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.521963596343994
+    },
+    {
+     "id": "short-137",
+     "hyp": "Hm, I think you mean the other Springfield.",
+     "wer": 0.14285714285714285,
+     "cer": 0.07894736842105263,
+     "utmos": 4.42501163482666
+    },
+    {
+     "id": "short-139",
+     "hyp": "Yes, that's exactly right.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.478868007659912
+    },
+    {
+     "id": "short-141",
+     "hyp": "Honestly, either one would work.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.473069190979004
+    },
+    {
+     "id": "short-143",
+     "hyp": "Note, the oven runs a little hot.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.434168815612793
+    },
+    {
+     "id": "short-145",
+     "hyp": "Right, let's start with the sauce.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.35057258605957
+    },
+    {
+     "id": "short-147",
+     "hyp": "Let's see, it's about a mile and a half.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.456862449645996
+    },
+    {
+     "id": "short-149",
+     "hyp": "Sure, Grandpa, I'll read it out loud.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.507310390472412
+    },
+    {
+     "id": "short-151",
+     "hyp": "Good evening, Olivia. Your lights are on.",
+     "wer": 0.0,
+     "cer": 0.0,
+     "utmos": 4.494370460510254
+    }
+   ],
+   "wer_mean": 0.009042082994448591,
+   "wer_ci95": [
+    0.005516918064324462,
+    0.012878590827102611
+   ],
+   "cer_mean": 0.003300415707571076,
+   "utmos_mean": 4.4679577397734755,
+   "utmos_ci95": [
+    4.445933942267075,
+    4.4875303968139315
+   ]
+  }
+ }
+}

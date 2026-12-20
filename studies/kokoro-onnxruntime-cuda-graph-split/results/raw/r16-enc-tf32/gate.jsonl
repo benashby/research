@@ -1,0 +1,10 @@
+{"t": 1797730289.6884902, "label": "T-t1", "waited_s": 330.3, "quiet": true, "cpu_busy": 0.2379, "gpu_util_max": 0}
+{"t": 1797730306.1951818, "label": "T2-t1", "waited_s": 6.0, "quiet": true, "cpu_busy": 0.2215, "gpu_util_max": 0}
+{"t": 1797730334.522024, "label": "T-t2", "waited_s": 18.0, "quiet": true, "cpu_busy": 0.1578, "gpu_util_max": 5}
+{"t": 1797730351.1812816, "label": "T2-t2", "waited_s": 6.0, "quiet": true, "cpu_busy": 0.1336, "gpu_util_max": 5}
+{"t": 1797730383.4574988, "label": "T-t3", "waited_s": 22.0, "quiet": true, "cpu_busy": 0.2421, "gpu_util_max": 5}
+{"t": 1797730875.9917881, "label": "T2-t3", "waited_s": 482.3, "quiet": true, "cpu_busy": 0.2033, "gpu_util_max": 9}
+{"t": 1797730892.4680352, "label": "T-t4", "waited_s": 6.0, "quiet": true, "cpu_busy": 0.1055, "gpu_util_max": 4}
+{"t": 1797730908.803877, "label": "T2-t4", "waited_s": 6.0, "quiet": true, "cpu_busy": 0.1428, "gpu_util_max": 3}
+{"t": 1797730925.1118588, "label": "T-t5", "waited_s": 6.0, "quiet": true, "cpu_busy": 0.1257, "gpu_util_max": 6}
+{"t": 1797730941.5712988, "label": "T2-t5", "waited_s": 6.0, "quiet": true, "cpu_busy": 0.1632, "gpu_util_max": 5}
